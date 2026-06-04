@@ -1,18 +1,103 @@
-.project-card {
-  border: 1px solid #dddddd;
-  border-radius: 12px;
-  padding: 1rem;
-  margin-bottom: 1rem;
+
+.hero {
+  background: linear-gradient(135deg, #263b72, #4e6fc0);
+  color: white;
+  padding: 3rem 1.5rem 4rem 1.5rem;
+  margin-bottom: 0;
+}
+
+.hero-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 760px;
+}
+
+.site-main {
+  max-width: 1120px;
+  margin: -2.25rem auto 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.search-panel {
   background: #ffffff;
+  border: 1px solid #e6e8eb;
+  border-radius: 18px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+
+.search-input {
+  width: 100%;
+  font-size: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d8dce3;
+  border-radius: 12px;
+}
+
+.result-count {
+  color: #6b7280;
+  margin: 0.85rem 0 0 0;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e6e8eb;
+  border-radius: 16px;
+  padding: 1.05rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.035);
 }
 
 .project-card h3 {
   margin-top: 0;
+  font-size: 1.08rem;
 }
 
-.search-box {
-  width: 100%;
-  padding: 0.75rem;
-  font-size: 1rem;
-  margin-bottom: 1rem;
+.project-desc {
+  color: #6b7280;
+  line-height: 1.45;
+}
+
+.project-meta {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.project-links a {
+  display: inline-block;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3157a3;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.project-links a:hover {
+  background: #dfe7ff;
+  text-decoration: none;
 }

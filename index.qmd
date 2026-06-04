@@ -1,33 +1,89 @@
 ---
 title: "Project Search Repository"
+page-layout: full
 ---
 
 ```{r}
 #| echo: false
 #| warning: false
 #| message: false
-
 library(readr)
-library(dplyr)
-library(DT)
+library(htmltools)
 
 projects <- read_csv("data/projects.csv", show_col_types = FALSE)
 
-datatable(
-  projects |> 
-    select(project_id, title, peers, topics, papers_md, code_md, videos_md, project_page),
-  filter = "top",
-  options = list(
-    pageLength = 16,
-    autoWidth = TRUE
-  ),
-  escape = FALSE,
-  colnames = c(
-    "Project ID", "Title", "Peers", "Topics",
-    "Papers", "Code", "Videos", "Project Page"
+make_card <- function(row) {
+  searchable <- paste(
+    row$project_id, row$title, row$description, row$peers, row$topics,
+    row$papers_md, row$code_md, row$videos_md, row$project_page,
+    collapse = " "
   )
+
+  tags$div(
+    class = "project-card",
+    `data-search` = tolower(searchable),
+    tags$h3(row$title),
+    tags$p(class = "project-desc", row$description),
+    tags$p(class = "project-meta", tags$strong("Peers: "), row$peers),
+    tags$p(class = "project-meta", tags$strong("Topics: "), row$topics),
+    tags$div(
+      class = "project-links",
+      tags$a(href = row$project_page, "Project page"),
+      tags$a(href = row$papers_md, "Papers"),
+      tags$a(href = row$code_md, "Code"),
+      tags$a(href = row$videos_md, "Videos")
+    )
+  )
+}
+
+tagList(
+  tags$section(
+    class = "hero",
+    tags$div(
+      class = "hero-inner",
+      tags$h1("Project Search Repository"),
+      tags$p("Search across 16 projects and quickly find the related peers, papers, code, and videos.")
+    )
+  ),
+  tags$main(
+    class = "site-main",
+    tags$div(
+      class = "search-panel",
+      tags$input(
+        id = "projectSearch",
+        class = "search-input",
+        type = "text",
+        placeholder = "Search by project title, peer, topic, paper, code, or video..."
+      ),
+      tags$p(id = "resultCount", class = "result-count")
+    ),
+    tags$div(
+      id = "projectGrid",
+      class = "project-grid",
+      lapply(seq_len(nrow(projects)), function(i) make_card(projects[i, ]))
+    )
+  ),
+  tags$script(HTML("
+    const input = document.getElementById('projectSearch');
+    const cards = Array.from(document.querySelectorAll('.project-card'));
+    const resultCount = document.getElementById('resultCount');
+
+    function updateCards() {
+      const q = input.value.toLowerCase().trim();
+      let visible = 0;
+
+      cards.forEach(card => {
+        const text = card.dataset.search;
+        const show = text.includes(q);
+        card.style.display = show ? '' : 'none';
+        if (show) visible += 1;
+      });
+
+      resultCount.textContent = `${visible} project(s) shown`;
+    }
+
+    input.addEventListener('input', updateCards);
+    updateCards();
+  "))
 )
 ```
-
-This page is generated from `data/projects.csv`.  
-Edit that CSV and the Markdown files inside each project folder to update the website.
