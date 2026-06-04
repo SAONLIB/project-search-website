@@ -141,26 +141,51 @@ ul.task-list li input[type="checkbox"] {
 <section class="hero">
 <div class="hero-inner">
 <h1>Project Search Repository</h1>
-<p>Search across 16 projects and quickly find the related peers, papers, code, and videos.</p>
+<p>Search across 16 projects by title, peer, topic, paper title, code keyword, video title, or custom keyword.</p>
 </div>
 </section>
 <main class="site-main">
 <div class="search-panel">
-<input id="projectSearch" class="search-input" type="text" placeholder="Search by project title, peer, topic, paper, code, or video...">
+<input id="projectSearch" class="search-input" type="text" placeholder="Try: PLINK, Olink, heritability, MRI, peer name, paper title, video title...">
 <p id="resultCount" class="result-count"></p>
+<p class="search-help">
+Search uses the columns in 
+<code>data/projects.csv</code>
+: title, description, peers, topics, paper_titles, code_keywords, video_titles, and search_keywords.
+</p>
 </div>
 <div id="projectGrid" class="project-grid">
-<div class="project-card" data-search="project01 project 1: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project01/papers.md projects/project01/code.md projects/project01/videos.md projects/project01/index.md">
-<h3 class="anchored">Project 1: Project Title Here</h3>
-<p class="project-desc">Short project description goes here.</p>
+<div class="project-card" data-search="project01 project 1: genetic qc pipeline quality control workflow for genotype data using plink, king, pc-air, and pc-relate. alice smith; john doe; maria chen genetics; qc; genotype data; reproducible pipeline genotype quality control best practices; pc-air ancestry inference; pc-relate relatedness estimation plink; king; pcair; pcrelate; hwe; maf; missingness; sex check; ancestry outliers genetic qc overview; running plink qc; relationship checking tutorial genotyping quality control hwe maf missingness ancestry relatedness king plink pc-air pc-relate projects/project01/papers.md projects/project01/code.md projects/project01/videos.md projects/project01/index.md">
+<p class="project-id">project01</p>
+<h3 class="anchored">Project 1: Genetic QC Pipeline</h3>
+<p class="project-desc">Quality control workflow for genotype data using PLINK, KING, PC-AiR, and PC-Relate.</p>
 <p class="project-meta">
 <strong>Peers: </strong>
-Peer 1; Peer 2; Peer 3
+Alice Smith; John Doe; Maria Chen
 </p>
 <p class="project-meta">
 <strong>Topics: </strong>
-topic1; topic2; topic3
+genetics; QC; genotype data; reproducible pipeline
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Genotype quality control best practices; PC-AiR ancestry inference; PC-Relate relatedness estimation
+</p>
+<p>
+<strong>Code keywords: </strong>
+plink; king; pcair; pcrelate; hwe; maf; missingness; sex check; ancestry outliers
+</p>
+<p>
+<strong>Videos: </strong>
+Genetic QC overview; Running PLINK QC; Relationship checking tutorial
+</p>
+<p>
+<strong>Keywords: </strong>
+genotyping quality control HWE MAF missingness ancestry relatedness KING PLINK PC-AiR PC-Relate
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project01/index.html">Project page</a>
 <a href="./projects/project01/papers.html">Papers</a>
@@ -168,17 +193,37 @@ topic1; topic2; topic3
 <a href="./projects/project01/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project02 project 2: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project02/papers.md projects/project02/code.md projects/project02/videos.md projects/project02/index.md">
-<h3 class="anchored">Project 2: Project Title Here</h3>
-<p class="project-desc">Short project description goes here.</p>
+<div class="project-card" data-search="project02 project 2: imaging genetics analysis workflow connecting brain imaging phenotypes with genomic variation. david lee; priya shah; emily wilson imaging genetics; mri; gwas; brain phenotypes imaging genetics methods; brain phenotype gwas; multi-site neuroimaging harmonization mri phenotypes; gwas; covariate adjustment; site effects; batch correction imaging genetics introduction; mri phenotype processing; gwas walkthrough brain mri imaging genetics gwas phenotype site harmonization neuroimaging projects/project02/papers.md projects/project02/code.md projects/project02/videos.md projects/project02/index.md">
+<p class="project-id">project02</p>
+<h3 class="anchored">Project 2: Imaging Genetics</h3>
+<p class="project-desc">Analysis workflow connecting brain imaging phenotypes with genomic variation.</p>
 <p class="project-meta">
 <strong>Peers: </strong>
-Peer 1; Peer 2; Peer 3
+David Lee; Priya Shah; Emily Wilson
 </p>
 <p class="project-meta">
 <strong>Topics: </strong>
-topic1; topic2; topic3
+imaging genetics; MRI; GWAS; brain phenotypes
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Imaging genetics methods; Brain phenotype GWAS; Multi-site neuroimaging harmonization
+</p>
+<p>
+<strong>Code keywords: </strong>
+MRI phenotypes; GWAS; covariate adjustment; site effects; batch correction
+</p>
+<p>
+<strong>Videos: </strong>
+Imaging genetics introduction; MRI phenotype processing; GWAS walkthrough
+</p>
+<p>
+<strong>Keywords: </strong>
+brain MRI imaging genetics GWAS phenotype site harmonization neuroimaging
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project02/index.html">Project page</a>
 <a href="./projects/project02/papers.html">Papers</a>
@@ -186,17 +231,37 @@ topic1; topic2; topic3
 <a href="./projects/project02/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project03 project 3: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project03/papers.md projects/project03/code.md projects/project03/videos.md projects/project03/index.md">
-<h3 class="anchored">Project 3: Project Title Here</h3>
-<p class="project-desc">Short project description goes here.</p>
+<div class="project-card" data-search="project03 project 3: olink proteomics proteomics data processing and qc for olink npx measurements. nora ahmed; ryan brown; harshitha rao proteomics; olink; npx; batch effects olink npx normalization; proteomics batch correction; protein qc methods olinkanalyze; npx; combat; limma; plate effect; lod; protein qc olink data overview; npx qc tutorial; proteomics batch correction olink proteomics npx plate batch intensity normalization combat limma lod projects/project03/papers.md projects/project03/code.md projects/project03/videos.md projects/project03/index.md">
+<p class="project-id">project03</p>
+<h3 class="anchored">Project 3: Olink Proteomics</h3>
+<p class="project-desc">Proteomics data processing and QC for Olink NPX measurements.</p>
 <p class="project-meta">
 <strong>Peers: </strong>
-Peer 1; Peer 2; Peer 3
+Nora Ahmed; Ryan Brown; Harshitha Rao
 </p>
 <p class="project-meta">
 <strong>Topics: </strong>
-topic1; topic2; topic3
+proteomics; Olink; NPX; batch effects
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Olink NPX normalization; Proteomics batch correction; Protein QC methods
+</p>
+<p>
+<strong>Code keywords: </strong>
+OlinkAnalyze; NPX; ComBat; limma; plate effect; LOD; protein QC
+</p>
+<p>
+<strong>Videos: </strong>
+Olink data overview; NPX QC tutorial; Proteomics batch correction
+</p>
+<p>
+<strong>Keywords: </strong>
+Olink proteomics NPX plate batch intensity normalization ComBat limma LOD
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project03/index.html">Project page</a>
 <a href="./projects/project03/papers.html">Papers</a>
@@ -204,17 +269,37 @@ topic1; topic2; topic3
 <a href="./projects/project03/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project04 project 4: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project04/papers.md projects/project04/code.md projects/project04/videos.md projects/project04/index.md">
-<h3 class="anchored">Project 4: Project Title Here</h3>
-<p class="project-desc">Short project description goes here.</p>
+<div class="project-card" data-search="project04 project 4: heritability estimation methods for snp heritability estimation using he regression, reml, ldsc, and adjusted he. wei zhang; lin chen; sandra safo heritability; he regression; ldsc; reml; variance components haseman-elston regression; ldsc heritability; adjusted he regression; variance component models he regression; reml; gcta; ldsc; adjhe; pc adjustment; random effects heritability overview; he regression derivation; ldsc tutorial snp heritability variance components he ldsc reml gcta adjhe pc correction projects/project04/papers.md projects/project04/code.md projects/project04/videos.md projects/project04/index.md">
+<p class="project-id">project04</p>
+<h3 class="anchored">Project 4: Heritability Estimation</h3>
+<p class="project-desc">Methods for SNP heritability estimation using HE regression, REML, LDSC, and adjusted HE.</p>
 <p class="project-meta">
 <strong>Peers: </strong>
-Peer 1; Peer 2; Peer 3
+Wei Zhang; Lin Chen; Sandra Safo
 </p>
 <p class="project-meta">
 <strong>Topics: </strong>
-topic1; topic2; topic3
+heritability; HE regression; LDSC; REML; variance components
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Haseman-Elston regression; LDSC heritability; Adjusted HE regression; Variance component models
+</p>
+<p>
+<strong>Code keywords: </strong>
+HE regression; REML; GCTA; LDSC; AdjHE; PC adjustment; random effects
+</p>
+<p>
+<strong>Videos: </strong>
+Heritability overview; HE regression derivation; LDSC tutorial
+</p>
+<p>
+<strong>Keywords: </strong>
+SNP heritability variance components HE LDSC REML GCTA AdjHE PC correction
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project04/index.html">Project page</a>
 <a href="./projects/project04/papers.html">Papers</a>
@@ -222,7 +307,8 @@ topic1; topic2; topic3
 <a href="./projects/project04/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project05 project 5: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project05/papers.md projects/project05/code.md projects/project05/videos.md projects/project05/index.md">
+<div class="project-card" data-search="project05 project 5: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project05/papers.md projects/project05/code.md projects/project05/videos.md projects/project05/index.md">
+<p class="project-id">project05</p>
 <h3 class="anchored">Project 5: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -233,6 +319,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project05/index.html">Project page</a>
 <a href="./projects/project05/papers.html">Papers</a>
@@ -240,7 +345,8 @@ topic1; topic2; topic3
 <a href="./projects/project05/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project06 project 6: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project06/papers.md projects/project06/code.md projects/project06/videos.md projects/project06/index.md">
+<div class="project-card" data-search="project06 project 6: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project06/papers.md projects/project06/code.md projects/project06/videos.md projects/project06/index.md">
+<p class="project-id">project06</p>
 <h3 class="anchored">Project 6: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -251,6 +357,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project06/index.html">Project page</a>
 <a href="./projects/project06/papers.html">Papers</a>
@@ -258,7 +383,8 @@ topic1; topic2; topic3
 <a href="./projects/project06/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project07 project 7: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project07/papers.md projects/project07/code.md projects/project07/videos.md projects/project07/index.md">
+<div class="project-card" data-search="project07 project 7: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project07/papers.md projects/project07/code.md projects/project07/videos.md projects/project07/index.md">
+<p class="project-id">project07</p>
 <h3 class="anchored">Project 7: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -269,6 +395,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project07/index.html">Project page</a>
 <a href="./projects/project07/papers.html">Papers</a>
@@ -276,7 +421,8 @@ topic1; topic2; topic3
 <a href="./projects/project07/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project08 project 8: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project08/papers.md projects/project08/code.md projects/project08/videos.md projects/project08/index.md">
+<div class="project-card" data-search="project08 project 8: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project08/papers.md projects/project08/code.md projects/project08/videos.md projects/project08/index.md">
+<p class="project-id">project08</p>
 <h3 class="anchored">Project 8: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -287,6 +433,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project08/index.html">Project page</a>
 <a href="./projects/project08/papers.html">Papers</a>
@@ -294,7 +459,8 @@ topic1; topic2; topic3
 <a href="./projects/project08/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project09 project 9: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project09/papers.md projects/project09/code.md projects/project09/videos.md projects/project09/index.md">
+<div class="project-card" data-search="project09 project 9: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project09/papers.md projects/project09/code.md projects/project09/videos.md projects/project09/index.md">
+<p class="project-id">project09</p>
 <h3 class="anchored">Project 9: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -305,6 +471,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project09/index.html">Project page</a>
 <a href="./projects/project09/papers.html">Papers</a>
@@ -312,7 +497,8 @@ topic1; topic2; topic3
 <a href="./projects/project09/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project10 project 10: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project10/papers.md projects/project10/code.md projects/project10/videos.md projects/project10/index.md">
+<div class="project-card" data-search="project10 project 10: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project10/papers.md projects/project10/code.md projects/project10/videos.md projects/project10/index.md">
+<p class="project-id">project10</p>
 <h3 class="anchored">Project 10: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -323,6 +509,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project10/index.html">Project page</a>
 <a href="./projects/project10/papers.html">Papers</a>
@@ -330,7 +535,8 @@ topic1; topic2; topic3
 <a href="./projects/project10/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project11 project 11: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project11/papers.md projects/project11/code.md projects/project11/videos.md projects/project11/index.md">
+<div class="project-card" data-search="project11 project 11: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project11/papers.md projects/project11/code.md projects/project11/videos.md projects/project11/index.md">
+<p class="project-id">project11</p>
 <h3 class="anchored">Project 11: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -341,6 +547,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project11/index.html">Project page</a>
 <a href="./projects/project11/papers.html">Papers</a>
@@ -348,7 +573,8 @@ topic1; topic2; topic3
 <a href="./projects/project11/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project12 project 12: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project12/papers.md projects/project12/code.md projects/project12/videos.md projects/project12/index.md">
+<div class="project-card" data-search="project12 project 12: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project12/papers.md projects/project12/code.md projects/project12/videos.md projects/project12/index.md">
+<p class="project-id">project12</p>
 <h3 class="anchored">Project 12: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -359,6 +585,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project12/index.html">Project page</a>
 <a href="./projects/project12/papers.html">Papers</a>
@@ -366,7 +611,8 @@ topic1; topic2; topic3
 <a href="./projects/project12/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project13 project 13: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project13/papers.md projects/project13/code.md projects/project13/videos.md projects/project13/index.md">
+<div class="project-card" data-search="project13 project 13: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project13/papers.md projects/project13/code.md projects/project13/videos.md projects/project13/index.md">
+<p class="project-id">project13</p>
 <h3 class="anchored">Project 13: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -377,6 +623,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project13/index.html">Project page</a>
 <a href="./projects/project13/papers.html">Papers</a>
@@ -384,7 +649,8 @@ topic1; topic2; topic3
 <a href="./projects/project13/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project14 project 14: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project14/papers.md projects/project14/code.md projects/project14/videos.md projects/project14/index.md">
+<div class="project-card" data-search="project14 project 14: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project14/papers.md projects/project14/code.md projects/project14/videos.md projects/project14/index.md">
+<p class="project-id">project14</p>
 <h3 class="anchored">Project 14: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -395,6 +661,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project14/index.html">Project page</a>
 <a href="./projects/project14/papers.html">Papers</a>
@@ -402,7 +687,8 @@ topic1; topic2; topic3
 <a href="./projects/project14/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project15 project 15: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project15/papers.md projects/project15/code.md projects/project15/videos.md projects/project15/index.md">
+<div class="project-card" data-search="project15 project 15: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project15/papers.md projects/project15/code.md projects/project15/videos.md projects/project15/index.md">
+<p class="project-id">project15</p>
 <h3 class="anchored">Project 15: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -413,6 +699,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project15/index.html">Project page</a>
 <a href="./projects/project15/papers.html">Papers</a>
@@ -420,7 +725,8 @@ topic1; topic2; topic3
 <a href="./projects/project15/videos.html">Videos</a>
 </div>
 </div>
-<div class="project-card" data-search="project16 project 16: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 projects/project16/papers.md projects/project16/code.md projects/project16/videos.md projects/project16/index.md">
+<div class="project-card" data-search="project16 project 16: project title here short project description goes here. peer 1; peer 2; peer 3 topic1; topic2; topic3 main paper title; background paper title; methods paper title r; quarto; workflow; analysis script; reproducibility project overview video; code walkthrough video; tutorial video add custom keywords here for search projects/project16/papers.md projects/project16/code.md projects/project16/videos.md projects/project16/index.md">
+<p class="project-id">project16</p>
 <h3 class="anchored">Project 16: Project Title Here</h3>
 <p class="project-desc">Short project description goes here.</p>
 <p class="project-meta">
@@ -431,6 +737,25 @@ Peer 1; Peer 2; Peer 3
 <strong>Topics: </strong>
 topic1; topic2; topic3
 </p>
+<details class="search-details">
+<summary>Searchable details</summary>
+<p>
+<strong>Papers: </strong>
+Main paper title; Background paper title; Methods paper title
+</p>
+<p>
+<strong>Code keywords: </strong>
+R; Quarto; workflow; analysis script; reproducibility
+</p>
+<p>
+<strong>Videos: </strong>
+Project overview video; Code walkthrough video; Tutorial video
+</p>
+<p>
+<strong>Keywords: </strong>
+add custom keywords here for search
+</p>
+</details>
 <div class="project-links">
 <a href="./projects/project16/index.html">Project page</a>
 <a href="./projects/project16/papers.html">Papers</a>
