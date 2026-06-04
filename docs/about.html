@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Project Search Repository - About</title>
+<title>Project Repository - About</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -58,7 +58,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -113,7 +112,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Project Search Repository</span>
+    <span class="navbar-title">Project Repository</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -135,6 +134,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://github.com/saonlib/project-search-website"> 
+<span class="menu-text">GitHub</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
           <div class="quarto-navbar-tools">
 </div>
@@ -142,14 +147,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -158,7 +161,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -170,18 +173,73 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This is a GitHub Pages website created with <strong>Quarto/R</strong>.</p>
-<p>Recommended workflow:</p>
+<div class="page-hero">
+<div class="hero-inner">
+<p class="hero-kicker">
+About this site
+</p>
+<section id="project-repository" class="level1">
+<h1>Project Repository</h1>
+<p class="hero-subtitle">
+This website is generated with Quarto and hosted on GitHub Pages. Project metadata live in <code>data/projects.csv</code>, while detailed content lives in Markdown files.
+</p>
+</section>
+</div>
+</div>
+<div class="site-main normal-top">
+<section id="how-to-update-this-site" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-update-this-site">How to update this site</h2>
 <ol type="1">
-<li>Edit project Markdown files in RStudio.</li>
-<li>Edit <code>data/projects.csv</code> when adding or changing project metadata.</li>
-<li>Render the website using:</li>
+<li>Edit <code>data/projects.csv</code> to update searchable metadata.</li>
+<li>Edit project Markdown files inside <code>projects/projectXX/</code>.</li>
+<li>Render the website:</li>
 </ol>
-<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>quarto<span class="sc">::</span><span class="fu">quarto_render</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <ol start="4" type="1">
-<li>Commit and push changes to GitHub from RStudio.</li>
-<li>GitHub Pages can serve the site from the <code>docs/</code> folder.</li>
+<li>Commit and push:</li>
 </ol>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add .</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"Update project website"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="where-content-lives" class="level2">
+<h2 class="anchored" data-anchor-id="where-content-lives">Where content lives</h2>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Content</th>
+<th>File location</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Search metadata</td>
+<td><code>data/projects.csv</code></td>
+</tr>
+<tr class="even">
+<td>Project overview</td>
+<td><code>projects/projectXX/index.md</code></td>
+</tr>
+<tr class="odd">
+<td>Peers</td>
+<td><code>projects/projectXX/peers.md</code></td>
+</tr>
+<tr class="even">
+<td>Papers</td>
+<td><code>projects/projectXX/papers.md</code></td>
+</tr>
+<tr class="odd">
+<td>Code</td>
+<td><code>projects/projectXX/code.md</code></td>
+</tr>
+<tr class="even">
+<td>Videos</td>
+<td><code>projects/projectXX/videos.md</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+</div>
 
 
 

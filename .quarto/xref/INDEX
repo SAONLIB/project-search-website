@@ -247,5 +247,20 @@
   },
   "about.qmd": {
     "about.html": "39470cde"
+  },
+  "project_page_templates/videos.md": {
+    "videos.html": "748a27c7"
+  },
+  "project_page_templates/index.md": {
+    "index.html": "7606587b"
+  },
+  "project_page_templates/code.md": {
+    "code.html": "44c7a7b7"
+  },
+  "project_page_templates/peers.md": {
+    "peers.html": "9b7963ad"
+  },
+  "project_page_templates/papers.md": {
+    "papers.html": "5f605ad0"
   }
 }

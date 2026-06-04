@@ -1,1592 +1,115 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "project_page_templates/papers.html",
+    "href": "project_page_templates/papers.html",
+    "title": "Papers",
     "section": "",
-    "text": "This is a GitHub Pages website created with Quarto/R.\nRecommended workflow:\n\nEdit project Markdown files in RStudio.\nEdit data/projects.csv when adding or changing project metadata.\nRender the website using:\n\nquarto::quarto_render()\n\nCommit and push changes to GitHub from RStudio.\nGitHub Pages can serve the site from the docs/ folder."
+    "text": "Use this page to keep publications, working papers, background references, and manuscript links.\n\n\n\n\nPaper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "All Projects",
+    "objectID": "project_page_templates/papers.html#project-papers-and-references",
+    "href": "project_page_templates/papers.html#project-papers-and-references",
+    "title": "Papers",
     "section": "",
-    "text": "## Project 1: Genetic QC Pipeline\n**Project ID:** project01\n**Description:** Quality control workflow for genotype data using PLINK, KING, PC-AiR, and PC-Relate.\n**Peers:** Alice Smith; John Doe; Maria Chen\n**Topics:** genetics; QC; genotype data; reproducible pipeline\n[Project page](projects/project01/index.md) | [Papers](projects/project01/papers.md) | [Code](projects/project01/code.md) | [Videos](projects/project01/videos.md)\n\n---\n\n## Project 2: Imaging Genetics\n**Project ID:** project02\n**Description:** Analysis workflow connecting brain imaging phenotypes with genomic variation.\n**Peers:** David Lee; Priya Shah; Emily Wilson\n**Topics:** imaging genetics; MRI; GWAS; brain phenotypes\n[Project page](projects/project02/index.md) | [Papers](projects/project02/papers.md) | [Code](projects/project02/code.md) | [Videos](projects/project02/videos.md)\n\n---\n\n## Project 3: Olink Proteomics\n**Project ID:** project03\n**Description:** Proteomics data processing and QC for Olink NPX measurements.\n**Peers:** Nora Ahmed; Ryan Brown; Harshitha Rao\n**Topics:** proteomics; Olink; NPX; batch effects\n[Project page](projects/project03/index.md) | [Papers](projects/project03/papers.md) | [Code](projects/project03/code.md) | [Videos](projects/project03/videos.md)\n\n---\n\n## Project 4: Heritability Estimation\n**Project ID:** project04\n**Description:** Methods for SNP heritability estimation using HE regression, REML, LDSC, and adjusted HE.\n**Peers:** Wei Zhang; Lin Chen; Sandra Safo\n**Topics:** heritability; HE regression; LDSC; REML; variance components\n[Project page](projects/project04/index.md) | [Papers](projects/project04/papers.md) | [Code](projects/project04/code.md) | [Videos](projects/project04/videos.md)\n\n---\n\n## Project 5: Project Title Here\n**Project ID:** project05\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project05/index.md) | [Papers](projects/project05/papers.md) | [Code](projects/project05/code.md) | [Videos](projects/project05/videos.md)\n\n---\n\n## Project 6: Project Title Here\n**Project ID:** project06\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project06/index.md) | [Papers](projects/project06/papers.md) | [Code](projects/project06/code.md) | [Videos](projects/project06/videos.md)\n\n---\n\n## Project 7: Project Title Here\n**Project ID:** project07\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project07/index.md) | [Papers](projects/project07/papers.md) | [Code](projects/project07/code.md) | [Videos](projects/project07/videos.md)\n\n---\n\n## Project 8: Project Title Here\n**Project ID:** project08\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project08/index.md) | [Papers](projects/project08/papers.md) | [Code](projects/project08/code.md) | [Videos](projects/project08/videos.md)\n\n---\n\n## Project 9: Project Title Here\n**Project ID:** project09\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project09/index.md) | [Papers](projects/project09/papers.md) | [Code](projects/project09/code.md) | [Videos](projects/project09/videos.md)\n\n---\n\n## Project 10: Project Title Here\n**Project ID:** project10\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project10/index.md) | [Papers](projects/project10/papers.md) | [Code](projects/project10/code.md) | [Videos](projects/project10/videos.md)\n\n---\n\n## Project 11: Project Title Here\n**Project ID:** project11\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project11/index.md) | [Papers](projects/project11/papers.md) | [Code](projects/project11/code.md) | [Videos](projects/project11/videos.md)\n\n---\n\n## Project 12: Project Title Here\n**Project ID:** project12\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project12/index.md) | [Papers](projects/project12/papers.md) | [Code](projects/project12/code.md) | [Videos](projects/project12/videos.md)\n\n---\n\n## Project 13: Project Title Here\n**Project ID:** project13\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project13/index.md) | [Papers](projects/project13/papers.md) | [Code](projects/project13/code.md) | [Videos](projects/project13/videos.md)\n\n---\n\n## Project 14: Project Title Here\n**Project ID:** project14\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project14/index.md) | [Papers](projects/project14/papers.md) | [Code](projects/project14/code.md) | [Videos](projects/project14/videos.md)\n\n---\n\n## Project 15: Project Title Here\n**Project ID:** project15\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project15/index.md) | [Papers](projects/project15/papers.md) | [Code](projects/project15/code.md) | [Videos](projects/project15/videos.md)\n\n---\n\n## Project 16: Project Title Here\n**Project ID:** project16\n**Description:** Short project description goes here.\n**Peers:** Peer 1; Peer 2; Peer 3\n**Topics:** topic1; topic2; topic3\n[Project page](projects/project16/index.md) | [Papers](projects/project16/papers.md) | [Code](projects/project16/code.md) | [Videos](projects/project16/videos.md)\n\n---"
+    "text": "Use this page to keep publications, working papers, background references, and manuscript links."
   },
   {
-    "objectID": "projects/project04/peers.html",
-    "href": "projects/project04/peers.html",
-    "title": "Project 4: Peers",
+    "objectID": "project_page_templates/code.html",
+    "href": "project_page_templates/code.html",
+    "title": "Code",
     "section": "",
-    "text": "Project 4: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+    "text": "Document scripts, GitHub folders, workflows, and instructions for reproducing the analysis.\n\n\n\n\nCode / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
   },
   {
-    "objectID": "projects/project04/index.html",
-    "href": "projects/project04/index.html",
-    "title": "Project 4: Project Title Here",
+    "objectID": "project_page_templates/code.html#project-code-and-workflows",
+    "href": "project_page_templates/code.html#project-code-and-workflows",
+    "title": "Code",
     "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+    "text": "Document scripts, GitHub folders, workflows, and instructions for reproducing the analysis."
   },
   {
-    "objectID": "projects/project04/index.html#overview",
-    "href": "projects/project04/index.html#overview",
-    "title": "Project 4: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project04/index.html#peers",
-    "href": "projects/project04/index.html#peers",
-    "title": "Project 4: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project04/index.html#papers",
-    "href": "projects/project04/index.html#papers",
-    "title": "Project 4: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project04/index.html#code",
-    "href": "projects/project04/index.html#code",
-    "title": "Project 4: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project04/index.html#videos",
-    "href": "projects/project04/index.html#videos",
-    "title": "Project 4: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project04/index.html#notes",
-    "href": "projects/project04/index.html#notes",
-    "title": "Project 4: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project03/papers.html",
-    "href": "projects/project03/papers.html",
-    "title": "Project 3: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project03/papers.html#key-references",
-    "href": "projects/project03/papers.html#key-references",
-    "title": "Project 3: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project03/code.html",
-    "href": "projects/project03/code.html",
-    "title": "Project 3: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project03/code.html#code-repository",
-    "href": "projects/project03/code.html#code-repository",
-    "title": "Project 3: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project03/code.html#reproducibility-notes",
-    "href": "projects/project03/code.html#reproducibility-notes",
-    "title": "Project 3: Code",
+    "objectID": "project_page_templates/code.html#reproducibility-notes",
+    "href": "project_page_templates/code.html#reproducibility-notes",
+    "title": "Code",
     "section": "",
     "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
   },
   {
-    "objectID": "projects/project03/videos.html",
-    "href": "projects/project03/videos.html",
-    "title": "Project 3: Videos",
+    "objectID": "project_page_templates/videos.html",
+    "href": "project_page_templates/videos.html",
+    "title": "Videos",
     "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+    "text": "Collect lectures, demos, code walkthroughs, and presentation recordings.\n\n\n\n\n\n\n\n\n\n\n\n\nVideo Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description"
   },
   {
-    "objectID": "projects/project03/videos.html#video-storage-recommendation",
-    "href": "projects/project03/videos.html#video-storage-recommendation",
-    "title": "Project 3: Videos",
+    "objectID": "project_page_templates/videos.html#project-videos",
+    "href": "project_page_templates/videos.html#project-videos",
+    "title": "Videos",
     "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+    "text": "Collect lectures, demos, code walkthroughs, and presentation recordings."
   },
   {
-    "objectID": "projects/project02/peers.html",
-    "href": "projects/project02/peers.html",
-    "title": "Project 2: Peers",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Project Repository",
     "section": "",
-    "text": "Project 2: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+    "text": "GitHub Pages · Quarto · Searchable project catalog\nA cleaner home for project resources\nSearch across projects, peers, papers, code, videos, and keywords from a single GitHub-hosted site.\n\nSearch projects\nBrowse all projects\n\n\n\n16\nProjects\n\n\n2\nActive\n\n\n19\nTopic labels\n\n\n\n\n\n\n\n\nSearch\nFind the right project resource\n\nSearch uses project metadata in data/projects.csv.\n\n\n\nAll\nActive\nGenetics\nProteomics\nHeritability\nMRI\n\n\n\n\n\n\nproject01\nActive\n\nGenetic QC\nProject 1: Genetic QC Pipeline\nA reproducible quality-control workflow for genotype data, including missingness, HWE, MAF, sex checks, ancestry checks, and relatedness.\n\nGenetics\nQC\nPLINK\nRelatedness\n\n\nPeers: \nAlice Smith; John Doe; Maria Chen\n\n\nSearchable details\n\nPapers: \nGenotype quality control best practices; PC-AiR ancestry inference; PC-Relate relatedness estimation\n\n\nCode: \nPLINK; KING; PC-AiR; PC-Relate; HWE; MAF; missingness; sex check\n\n\nVideos: \nGenetic QC overview; Running PLINK QC; Relationship checking tutorial\n\n\nKeywords: \ngenotyping quality control ancestry relatedness missingness HWE MAF\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject02\nPlanning\n\nImaging Genetics\nProject 2: Imaging Genetics\nA workflow connecting brain imaging phenotypes with genomic variation, including site adjustment and reproducible GWAS workflows.\n\nMRI\nGWAS\nBrain phenotypes\nImaging genetics\n\n\nPeers: \nDavid Lee; Priya Shah; Emily Wilson\n\n\nSearchable details\n\nPapers: \nImaging genetics methods; Brain phenotype GWAS; Multi-site neuroimaging harmonization\n\n\nCode: \nMRI phenotypes; GWAS; covariate adjustment; site effects; batch correction\n\n\nVideos: \nImaging genetics introduction; MRI phenotype processing; GWAS walkthrough\n\n\nKeywords: \nbrain MRI imaging genetics GWAS phenotype harmonization neuroimaging\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject03\nActive\n\nOlink Proteomics\nProject 3: Olink Proteomics\nProteomics data processing and QC for Olink NPX measurements, with attention to plate effects, normalization, and reproducibility.\n\nOlink\nProteomics\nNPX\nBatch effects\n\n\nPeers: \nNora Ahmed; Ryan Brown; Harshitha Rao\n\n\nSearchable details\n\nPapers: \nOlink NPX normalization; Proteomics batch correction; Protein QC methods\n\n\nCode: \nOlinkAnalyze; NPX; ComBat; limma; plate effect; LOD; protein QC\n\n\nVideos: \nOlink data overview; NPX QC tutorial; Proteomics batch correction\n\n\nKeywords: \nOlink proteomics NPX plate batch intensity normalization ComBat limma LOD\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject04\nDrafting\n\nHeritability\nProject 4: Heritability Estimation\nMethods for SNP heritability estimation using HE regression, REML, LDSC, and adjusted HE approaches.\n\nHeritability\nHE regression\nLDSC\nREML\n\n\nPeers: \nWei Zhang; Lin Chen; Sandra Safo\n\n\nSearchable details\n\nPapers: \nHaseman-Elston regression; LDSC heritability; Adjusted HE regression; Variance component models\n\n\nCode: \nHE regression; REML; GCTA; LDSC; AdjHE; PC adjustment; random effects\n\n\nVideos: \nHeritability overview; HE regression derivation; LDSC tutorial\n\n\nKeywords: \nSNP heritability variance components HE LDSC REML GCTA AdjHE\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject05\nNot started\n\nProject 5\nProject 5: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject06\nNot started\n\nProject 6\nProject 6: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject07\nNot started\n\nProject 7\nProject 7: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject08\nNot started\n\nProject 8\nProject 8: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject09\nNot started\n\nProject 9\nProject 9: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject10\nNot started\n\nProject 10\nProject 10: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject11\nNot started\n\nProject 11\nProject 11: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject12\nNot started\n\nProject 12\nProject 12: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject13\nNot started\n\nProject 13\nProject 13: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject14\nNot started\n\nProject 14\nProject 14: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject15\nNot started\n\nProject 15\nProject 15: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos\n\n\n\n\nproject16\nNot started\n\nProject 16\nProject 16: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nTopic 1\nTopic 2\nTopic 3\n\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nOverview\nPeers\nPapers\nCode\nVideos"
   },
   {
-    "objectID": "projects/project02/index.html",
-    "href": "projects/project02/index.html",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project02/index.html#overview",
-    "href": "projects/project02/index.html#overview",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project02/index.html#peers",
-    "href": "projects/project02/index.html#peers",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project02/index.html#papers",
-    "href": "projects/project02/index.html#papers",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project02/index.html#code",
-    "href": "projects/project02/index.html#code",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project02/index.html#videos",
-    "href": "projects/project02/index.html#videos",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project02/index.html#notes",
-    "href": "projects/project02/index.html#notes",
-    "title": "Project 2: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project05/papers.html",
-    "href": "projects/project05/papers.html",
-    "title": "Project 5: Papers",
+    "objectID": "projects/project04/papers.html",
+    "href": "projects/project04/papers.html",
+    "title": "Project 4: Papers",
     "section": "",
     "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
   },
   {
-    "objectID": "projects/project05/papers.html#key-references",
-    "href": "projects/project05/papers.html#key-references",
-    "title": "Project 5: Papers",
+    "objectID": "projects/project04/papers.html#key-references",
+    "href": "projects/project04/papers.html#key-references",
+    "title": "Project 4: Papers",
     "section": "",
     "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
   },
   {
-    "objectID": "projects/project05/code.html",
-    "href": "projects/project05/code.html",
-    "title": "Project 5: Code",
+    "objectID": "projects/project04/code.html",
+    "href": "projects/project04/code.html",
+    "title": "Project 4: Code",
     "section": "",
     "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
   },
   {
-    "objectID": "projects/project05/code.html#code-repository",
-    "href": "projects/project05/code.html#code-repository",
-    "title": "Project 5: Code",
+    "objectID": "projects/project04/code.html#code-repository",
+    "href": "projects/project04/code.html#code-repository",
+    "title": "Project 4: Code",
     "section": "",
     "text": "Add GitHub folder or external repository links here."
   },
   {
-    "objectID": "projects/project05/code.html#reproducibility-notes",
-    "href": "projects/project05/code.html#reproducibility-notes",
-    "title": "Project 5: Code",
+    "objectID": "projects/project04/code.html#reproducibility-notes",
+    "href": "projects/project04/code.html#reproducibility-notes",
+    "title": "Project 4: Code",
     "section": "",
     "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
   },
   {
-    "objectID": "projects/project05/videos.html",
-    "href": "projects/project05/videos.html",
-    "title": "Project 5: Videos",
+    "objectID": "projects/project04/videos.html",
+    "href": "projects/project04/videos.html",
+    "title": "Project 4: Videos",
     "section": "",
     "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
   },
   {
-    "objectID": "projects/project05/videos.html#video-storage-recommendation",
-    "href": "projects/project05/videos.html#video-storage-recommendation",
-    "title": "Project 5: Videos",
+    "objectID": "projects/project04/videos.html#video-storage-recommendation",
+    "href": "projects/project04/videos.html#video-storage-recommendation",
+    "title": "Project 4: Videos",
     "section": "",
     "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
   },
   {
-    "objectID": "projects/project16/peers.html",
-    "href": "projects/project16/peers.html",
-    "title": "Project 16: Peers",
-    "section": "",
-    "text": "Project 16: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project16/index.html",
-    "href": "projects/project16/index.html",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project16/index.html#overview",
-    "href": "projects/project16/index.html#overview",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project16/index.html#peers",
-    "href": "projects/project16/index.html#peers",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project16/index.html#papers",
-    "href": "projects/project16/index.html#papers",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project16/index.html#code",
-    "href": "projects/project16/index.html#code",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project16/index.html#videos",
-    "href": "projects/project16/index.html#videos",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project16/index.html#notes",
-    "href": "projects/project16/index.html#notes",
-    "title": "Project 16: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project11/papers.html",
-    "href": "projects/project11/papers.html",
-    "title": "Project 11: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project11/papers.html#key-references",
-    "href": "projects/project11/papers.html#key-references",
-    "title": "Project 11: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project11/code.html",
-    "href": "projects/project11/code.html",
-    "title": "Project 11: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project11/code.html#code-repository",
-    "href": "projects/project11/code.html#code-repository",
-    "title": "Project 11: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project11/code.html#reproducibility-notes",
-    "href": "projects/project11/code.html#reproducibility-notes",
-    "title": "Project 11: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project11/videos.html",
-    "href": "projects/project11/videos.html",
-    "title": "Project 11: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project11/videos.html#video-storage-recommendation",
-    "href": "projects/project11/videos.html#video-storage-recommendation",
-    "title": "Project 11: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project10/peers.html",
-    "href": "projects/project10/peers.html",
-    "title": "Project 10: Peers",
-    "section": "",
-    "text": "Project 10: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project10/index.html",
-    "href": "projects/project10/index.html",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project10/index.html#overview",
-    "href": "projects/project10/index.html#overview",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project10/index.html#peers",
-    "href": "projects/project10/index.html#peers",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project10/index.html#papers",
-    "href": "projects/project10/index.html#papers",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project10/index.html#code",
-    "href": "projects/project10/index.html#code",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project10/index.html#videos",
-    "href": "projects/project10/index.html#videos",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project10/index.html#notes",
-    "href": "projects/project10/index.html#notes",
-    "title": "Project 10: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project07/papers.html",
-    "href": "projects/project07/papers.html",
-    "title": "Project 7: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project07/papers.html#key-references",
-    "href": "projects/project07/papers.html#key-references",
-    "title": "Project 7: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project07/code.html",
-    "href": "projects/project07/code.html",
-    "title": "Project 7: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project07/code.html#code-repository",
-    "href": "projects/project07/code.html#code-repository",
-    "title": "Project 7: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project07/code.html#reproducibility-notes",
-    "href": "projects/project07/code.html#reproducibility-notes",
-    "title": "Project 7: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project07/videos.html",
-    "href": "projects/project07/videos.html",
-    "title": "Project 7: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project07/videos.html#video-storage-recommendation",
-    "href": "projects/project07/videos.html#video-storage-recommendation",
-    "title": "Project 7: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project09/peers.html",
-    "href": "projects/project09/peers.html",
-    "title": "Project 9: Peers",
-    "section": "",
-    "text": "Project 9: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project09/index.html",
-    "href": "projects/project09/index.html",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project09/index.html#overview",
-    "href": "projects/project09/index.html#overview",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project09/index.html#peers",
-    "href": "projects/project09/index.html#peers",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project09/index.html#papers",
-    "href": "projects/project09/index.html#papers",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project09/index.html#code",
-    "href": "projects/project09/index.html#code",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project09/index.html#videos",
-    "href": "projects/project09/index.html#videos",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project09/index.html#notes",
-    "href": "projects/project09/index.html#notes",
-    "title": "Project 9: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project08/papers.html",
-    "href": "projects/project08/papers.html",
-    "title": "Project 8: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project08/papers.html#key-references",
-    "href": "projects/project08/papers.html#key-references",
-    "title": "Project 8: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project08/code.html",
-    "href": "projects/project08/code.html",
-    "title": "Project 8: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project08/code.html#code-repository",
-    "href": "projects/project08/code.html#code-repository",
-    "title": "Project 8: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project08/code.html#reproducibility-notes",
-    "href": "projects/project08/code.html#reproducibility-notes",
-    "title": "Project 8: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project08/videos.html",
-    "href": "projects/project08/videos.html",
-    "title": "Project 8: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project08/videos.html#video-storage-recommendation",
-    "href": "projects/project08/videos.html#video-storage-recommendation",
-    "title": "Project 8: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project06/peers.html",
-    "href": "projects/project06/peers.html",
-    "title": "Project 6: Peers",
-    "section": "",
-    "text": "Project 6: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project06/index.html",
-    "href": "projects/project06/index.html",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project06/index.html#overview",
-    "href": "projects/project06/index.html#overview",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project06/index.html#peers",
-    "href": "projects/project06/index.html#peers",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project06/index.html#papers",
-    "href": "projects/project06/index.html#papers",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project06/index.html#code",
-    "href": "projects/project06/index.html#code",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project06/index.html#videos",
-    "href": "projects/project06/index.html#videos",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project06/index.html#notes",
-    "href": "projects/project06/index.html#notes",
-    "title": "Project 6: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project01/papers.html",
-    "href": "projects/project01/papers.html",
-    "title": "Project 1: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project01/papers.html#key-references",
-    "href": "projects/project01/papers.html#key-references",
-    "title": "Project 1: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project01/code.html",
-    "href": "projects/project01/code.html",
-    "title": "Project 1: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project01/code.html#code-repository",
-    "href": "projects/project01/code.html#code-repository",
-    "title": "Project 1: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project01/code.html#reproducibility-notes",
-    "href": "projects/project01/code.html#reproducibility-notes",
-    "title": "Project 1: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project01/videos.html",
-    "href": "projects/project01/videos.html",
-    "title": "Project 1: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project01/videos.html#video-storage-recommendation",
-    "href": "projects/project01/videos.html#video-storage-recommendation",
-    "title": "Project 1: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project12/peers.html",
-    "href": "projects/project12/peers.html",
-    "title": "Project 12: Peers",
-    "section": "",
-    "text": "Project 12: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project12/index.html",
-    "href": "projects/project12/index.html",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project12/index.html#overview",
-    "href": "projects/project12/index.html#overview",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project12/index.html#peers",
-    "href": "projects/project12/index.html#peers",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project12/index.html#papers",
-    "href": "projects/project12/index.html#papers",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project12/index.html#code",
-    "href": "projects/project12/index.html#code",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project12/index.html#videos",
-    "href": "projects/project12/index.html#videos",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project12/index.html#notes",
-    "href": "projects/project12/index.html#notes",
-    "title": "Project 12: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project15/papers.html",
-    "href": "projects/project15/papers.html",
-    "title": "Project 15: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project15/papers.html#key-references",
-    "href": "projects/project15/papers.html#key-references",
-    "title": "Project 15: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project15/code.html",
-    "href": "projects/project15/code.html",
-    "title": "Project 15: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project15/code.html#code-repository",
-    "href": "projects/project15/code.html#code-repository",
-    "title": "Project 15: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project15/code.html#reproducibility-notes",
-    "href": "projects/project15/code.html#reproducibility-notes",
-    "title": "Project 15: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project15/videos.html",
-    "href": "projects/project15/videos.html",
-    "title": "Project 15: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project15/videos.html#video-storage-recommendation",
-    "href": "projects/project15/videos.html#video-storage-recommendation",
-    "title": "Project 15: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project14/peers.html",
-    "href": "projects/project14/peers.html",
-    "title": "Project 14: Peers",
-    "section": "",
-    "text": "Project 14: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project14/index.html",
-    "href": "projects/project14/index.html",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project14/index.html#overview",
-    "href": "projects/project14/index.html#overview",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project14/index.html#peers",
-    "href": "projects/project14/index.html#peers",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project14/index.html#papers",
-    "href": "projects/project14/index.html#papers",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project14/index.html#code",
-    "href": "projects/project14/index.html#code",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project14/index.html#videos",
-    "href": "projects/project14/index.html#videos",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project14/index.html#notes",
-    "href": "projects/project14/index.html#notes",
-    "title": "Project 14: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project13/papers.html",
-    "href": "projects/project13/papers.html",
-    "title": "Project 13: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project13/papers.html#key-references",
-    "href": "projects/project13/papers.html#key-references",
-    "title": "Project 13: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project13/code.html",
-    "href": "projects/project13/code.html",
-    "title": "Project 13: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project13/code.html#code-repository",
-    "href": "projects/project13/code.html#code-repository",
-    "title": "Project 13: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project13/code.html#reproducibility-notes",
-    "href": "projects/project13/code.html#reproducibility-notes",
-    "title": "Project 13: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project13/videos.html",
-    "href": "projects/project13/videos.html",
-    "title": "Project 13: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project13/videos.html#video-storage-recommendation",
-    "href": "projects/project13/videos.html#video-storage-recommendation",
-    "title": "Project 13: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project13/index.html",
-    "href": "projects/project13/index.html",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project13/index.html#overview",
-    "href": "projects/project13/index.html#overview",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project13/index.html#peers",
-    "href": "projects/project13/index.html#peers",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project13/index.html#papers",
-    "href": "projects/project13/index.html#papers",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project13/index.html#code",
-    "href": "projects/project13/index.html#code",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project13/index.html#videos",
-    "href": "projects/project13/index.html#videos",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project13/index.html#notes",
-    "href": "projects/project13/index.html#notes",
-    "title": "Project 13: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project13/peers.html",
-    "href": "projects/project13/peers.html",
-    "title": "Project 13: Peers",
-    "section": "",
-    "text": "Project 13: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project14/videos.html",
-    "href": "projects/project14/videos.html",
-    "title": "Project 14: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project14/videos.html#video-storage-recommendation",
-    "href": "projects/project14/videos.html#video-storage-recommendation",
-    "title": "Project 14: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project14/code.html",
-    "href": "projects/project14/code.html",
-    "title": "Project 14: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project14/code.html#code-repository",
-    "href": "projects/project14/code.html#code-repository",
-    "title": "Project 14: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project14/code.html#reproducibility-notes",
-    "href": "projects/project14/code.html#reproducibility-notes",
-    "title": "Project 14: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project14/papers.html",
-    "href": "projects/project14/papers.html",
-    "title": "Project 14: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project14/papers.html#key-references",
-    "href": "projects/project14/papers.html#key-references",
-    "title": "Project 14: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project15/index.html",
-    "href": "projects/project15/index.html",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project15/index.html#overview",
-    "href": "projects/project15/index.html#overview",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project15/index.html#peers",
-    "href": "projects/project15/index.html#peers",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project15/index.html#papers",
-    "href": "projects/project15/index.html#papers",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project15/index.html#code",
-    "href": "projects/project15/index.html#code",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project15/index.html#videos",
-    "href": "projects/project15/index.html#videos",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project15/index.html#notes",
-    "href": "projects/project15/index.html#notes",
-    "title": "Project 15: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project15/peers.html",
-    "href": "projects/project15/peers.html",
-    "title": "Project 15: Peers",
-    "section": "",
-    "text": "Project 15: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project12/videos.html",
-    "href": "projects/project12/videos.html",
-    "title": "Project 12: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project12/videos.html#video-storage-recommendation",
-    "href": "projects/project12/videos.html#video-storage-recommendation",
-    "title": "Project 12: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project12/code.html",
-    "href": "projects/project12/code.html",
-    "title": "Project 12: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project12/code.html#code-repository",
-    "href": "projects/project12/code.html#code-repository",
-    "title": "Project 12: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project12/code.html#reproducibility-notes",
-    "href": "projects/project12/code.html#reproducibility-notes",
-    "title": "Project 12: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project12/papers.html",
-    "href": "projects/project12/papers.html",
-    "title": "Project 12: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project12/papers.html#key-references",
-    "href": "projects/project12/papers.html#key-references",
-    "title": "Project 12: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project01/index.html",
-    "href": "projects/project01/index.html",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project01/index.html#overview",
-    "href": "projects/project01/index.html#overview",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project01/index.html#peers",
-    "href": "projects/project01/index.html#peers",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project01/index.html#papers",
-    "href": "projects/project01/index.html#papers",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project01/index.html#code",
-    "href": "projects/project01/index.html#code",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project01/index.html#videos",
-    "href": "projects/project01/index.html#videos",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project01/index.html#notes",
-    "href": "projects/project01/index.html#notes",
-    "title": "Project 1: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project01/peers.html",
-    "href": "projects/project01/peers.html",
-    "title": "Project 1: Peers",
-    "section": "",
-    "text": "Project 1: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project06/videos.html",
-    "href": "projects/project06/videos.html",
-    "title": "Project 6: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project06/videos.html#video-storage-recommendation",
-    "href": "projects/project06/videos.html#video-storage-recommendation",
-    "title": "Project 6: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project06/code.html",
-    "href": "projects/project06/code.html",
-    "title": "Project 6: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project06/code.html#code-repository",
-    "href": "projects/project06/code.html#code-repository",
-    "title": "Project 6: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project06/code.html#reproducibility-notes",
-    "href": "projects/project06/code.html#reproducibility-notes",
-    "title": "Project 6: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project06/papers.html",
-    "href": "projects/project06/papers.html",
-    "title": "Project 6: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project06/papers.html#key-references",
-    "href": "projects/project06/papers.html#key-references",
-    "title": "Project 6: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project08/index.html",
-    "href": "projects/project08/index.html",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project08/index.html#overview",
-    "href": "projects/project08/index.html#overview",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project08/index.html#peers",
-    "href": "projects/project08/index.html#peers",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project08/index.html#papers",
-    "href": "projects/project08/index.html#papers",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project08/index.html#code",
-    "href": "projects/project08/index.html#code",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project08/index.html#videos",
-    "href": "projects/project08/index.html#videos",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project08/index.html#notes",
-    "href": "projects/project08/index.html#notes",
-    "title": "Project 8: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project08/peers.html",
-    "href": "projects/project08/peers.html",
-    "title": "Project 8: Peers",
-    "section": "",
-    "text": "Project 8: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project09/videos.html",
-    "href": "projects/project09/videos.html",
-    "title": "Project 9: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project09/videos.html#video-storage-recommendation",
-    "href": "projects/project09/videos.html#video-storage-recommendation",
-    "title": "Project 9: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project09/code.html",
-    "href": "projects/project09/code.html",
-    "title": "Project 9: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project09/code.html#code-repository",
-    "href": "projects/project09/code.html#code-repository",
-    "title": "Project 9: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project09/code.html#reproducibility-notes",
-    "href": "projects/project09/code.html#reproducibility-notes",
-    "title": "Project 9: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project09/papers.html",
-    "href": "projects/project09/papers.html",
-    "title": "Project 9: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project09/papers.html#key-references",
-    "href": "projects/project09/papers.html#key-references",
-    "title": "Project 9: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project07/index.html",
-    "href": "projects/project07/index.html",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project07/index.html#overview",
-    "href": "projects/project07/index.html#overview",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project07/index.html#peers",
-    "href": "projects/project07/index.html#peers",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project07/index.html#papers",
-    "href": "projects/project07/index.html#papers",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project07/index.html#code",
-    "href": "projects/project07/index.html#code",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project07/index.html#videos",
-    "href": "projects/project07/index.html#videos",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project07/index.html#notes",
-    "href": "projects/project07/index.html#notes",
-    "title": "Project 7: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project07/peers.html",
-    "href": "projects/project07/peers.html",
-    "title": "Project 7: Peers",
-    "section": "",
-    "text": "Project 7: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project10/videos.html",
-    "href": "projects/project10/videos.html",
-    "title": "Project 10: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project10/videos.html#video-storage-recommendation",
-    "href": "projects/project10/videos.html#video-storage-recommendation",
-    "title": "Project 10: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project10/code.html",
-    "href": "projects/project10/code.html",
-    "title": "Project 10: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project10/code.html#code-repository",
-    "href": "projects/project10/code.html#code-repository",
-    "title": "Project 10: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project10/code.html#reproducibility-notes",
-    "href": "projects/project10/code.html#reproducibility-notes",
-    "title": "Project 10: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project10/papers.html",
-    "href": "projects/project10/papers.html",
-    "title": "Project 10: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project10/papers.html#key-references",
-    "href": "projects/project10/papers.html#key-references",
-    "title": "Project 10: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project11/index.html",
-    "href": "projects/project11/index.html",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project11/index.html#overview",
-    "href": "projects/project11/index.html#overview",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project11/index.html#peers",
-    "href": "projects/project11/index.html#peers",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project11/index.html#papers",
-    "href": "projects/project11/index.html#papers",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project11/index.html#code",
-    "href": "projects/project11/index.html#code",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project11/index.html#videos",
-    "href": "projects/project11/index.html#videos",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project11/index.html#notes",
-    "href": "projects/project11/index.html#notes",
-    "title": "Project 11: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project11/peers.html",
-    "href": "projects/project11/peers.html",
-    "title": "Project 11: Peers",
-    "section": "",
-    "text": "Project 11: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project16/videos.html",
-    "href": "projects/project16/videos.html",
-    "title": "Project 16: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project16/videos.html#video-storage-recommendation",
-    "href": "projects/project16/videos.html#video-storage-recommendation",
-    "title": "Project 16: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project16/code.html",
-    "href": "projects/project16/code.html",
-    "title": "Project 16: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project16/code.html#code-repository",
-    "href": "projects/project16/code.html#code-repository",
-    "title": "Project 16: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project16/code.html#reproducibility-notes",
-    "href": "projects/project16/code.html#reproducibility-notes",
-    "title": "Project 16: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project16/papers.html",
-    "href": "projects/project16/papers.html",
-    "title": "Project 16: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project16/papers.html#key-references",
-    "href": "projects/project16/papers.html#key-references",
-    "title": "Project 16: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project05/index.html",
-    "href": "projects/project05/index.html",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project05/index.html#overview",
-    "href": "projects/project05/index.html#overview",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "Write a short description of this project."
-  },
-  {
-    "objectID": "projects/project05/index.html#peers",
-    "href": "projects/project05/index.html#peers",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "See peers.md."
-  },
-  {
-    "objectID": "projects/project05/index.html#papers",
-    "href": "projects/project05/index.html#papers",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "See papers.md."
-  },
-  {
-    "objectID": "projects/project05/index.html#code",
-    "href": "projects/project05/index.html#code",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "See code.md."
-  },
-  {
-    "objectID": "projects/project05/index.html#videos",
-    "href": "projects/project05/index.html#videos",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "See videos.md."
-  },
-  {
-    "objectID": "projects/project05/index.html#notes",
-    "href": "projects/project05/index.html#notes",
-    "title": "Project 5: Project Title Here",
-    "section": "",
-    "text": "Add any project-specific notes here."
-  },
-  {
-    "objectID": "projects/project05/peers.html",
-    "href": "projects/project05/peers.html",
-    "title": "Project 5: Peers",
-    "section": "",
-    "text": "Project 5: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project02/videos.html",
-    "href": "projects/project02/videos.html",
-    "title": "Project 2: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project02/videos.html#video-storage-recommendation",
-    "href": "projects/project02/videos.html#video-storage-recommendation",
-    "title": "Project 2: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project02/code.html",
-    "href": "projects/project02/code.html",
-    "title": "Project 2: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project02/code.html#code-repository",
-    "href": "projects/project02/code.html#code-repository",
-    "title": "Project 2: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project02/code.html#reproducibility-notes",
-    "href": "projects/project02/code.html#reproducibility-notes",
-    "title": "Project 2: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project02/papers.html",
-    "href": "projects/project02/papers.html",
-    "title": "Project 2: Papers",
-    "section": "",
-    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
-  },
-  {
-    "objectID": "projects/project02/papers.html#key-references",
-    "href": "projects/project02/papers.html#key-references",
-    "title": "Project 2: Papers",
-    "section": "",
-    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+    "objectID": "projects/project03/peers.html",
+    "href": "projects/project03/peers.html",
+    "title": "Project 3: Peers",
+    "section": "",
+    "text": "Project 3: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
   },
   {
     "objectID": "projects/project03/index.html",
@@ -1638,66 +161,1648 @@
     "text": "Add any project-specific notes here."
   },
   {
-    "objectID": "projects/project03/peers.html",
-    "href": "projects/project03/peers.html",
-    "title": "Project 3: Peers",
-    "section": "",
-    "text": "Project 3: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
-  },
-  {
-    "objectID": "projects/project04/videos.html",
-    "href": "projects/project04/videos.html",
-    "title": "Project 4: Videos",
-    "section": "",
-    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project04/videos.html#video-storage-recommendation",
-    "href": "projects/project04/videos.html#video-storage-recommendation",
-    "title": "Project 4: Videos",
-    "section": "",
-    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
-  },
-  {
-    "objectID": "projects/project04/code.html",
-    "href": "projects/project04/code.html",
-    "title": "Project 4: Code",
-    "section": "",
-    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project04/code.html#code-repository",
-    "href": "projects/project04/code.html#code-repository",
-    "title": "Project 4: Code",
-    "section": "",
-    "text": "Add GitHub folder or external repository links here."
-  },
-  {
-    "objectID": "projects/project04/code.html#reproducibility-notes",
-    "href": "projects/project04/code.html#reproducibility-notes",
-    "title": "Project 4: Code",
-    "section": "",
-    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
-  },
-  {
-    "objectID": "projects/project04/papers.html",
-    "href": "projects/project04/papers.html",
-    "title": "Project 4: Papers",
+    "objectID": "projects/project02/papers.html",
+    "href": "projects/project02/papers.html",
+    "title": "Project 2: Papers",
     "section": "",
     "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
   },
   {
-    "objectID": "projects/project04/papers.html#key-references",
-    "href": "projects/project04/papers.html#key-references",
-    "title": "Project 4: Papers",
+    "objectID": "projects/project02/papers.html#key-references",
+    "href": "projects/project02/papers.html#key-references",
+    "title": "Project 2: Papers",
     "section": "",
     "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Project Search Repository",
+    "objectID": "projects/project02/code.html",
+    "href": "projects/project02/code.html",
+    "title": "Project 2: Code",
     "section": "",
-    "text": "Project Search Repository\nSearch across 16 projects by title, peer, topic, paper title, code keyword, video title, or custom keyword.\n\n\n\n\n\n\n\nSearch uses the columns in \ndata/projects.csv\n: title, description, peers, topics, paper_titles, code_keywords, video_titles, and search_keywords.\n\n\n\n\nproject01\nProject 1: Genetic QC Pipeline\nQuality control workflow for genotype data using PLINK, KING, PC-AiR, and PC-Relate.\n\nPeers: \nAlice Smith; John Doe; Maria Chen\n\n\nTopics: \ngenetics; QC; genotype data; reproducible pipeline\n\n\nSearchable details\n\nPapers: \nGenotype quality control best practices; PC-AiR ancestry inference; PC-Relate relatedness estimation\n\n\nCode keywords: \nplink; king; pcair; pcrelate; hwe; maf; missingness; sex check; ancestry outliers\n\n\nVideos: \nGenetic QC overview; Running PLINK QC; Relationship checking tutorial\n\n\nKeywords: \ngenotyping quality control HWE MAF missingness ancestry relatedness KING PLINK PC-AiR PC-Relate\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject02\nProject 2: Imaging Genetics\nAnalysis workflow connecting brain imaging phenotypes with genomic variation.\n\nPeers: \nDavid Lee; Priya Shah; Emily Wilson\n\n\nTopics: \nimaging genetics; MRI; GWAS; brain phenotypes\n\n\nSearchable details\n\nPapers: \nImaging genetics methods; Brain phenotype GWAS; Multi-site neuroimaging harmonization\n\n\nCode keywords: \nMRI phenotypes; GWAS; covariate adjustment; site effects; batch correction\n\n\nVideos: \nImaging genetics introduction; MRI phenotype processing; GWAS walkthrough\n\n\nKeywords: \nbrain MRI imaging genetics GWAS phenotype site harmonization neuroimaging\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject03\nProject 3: Olink Proteomics\nProteomics data processing and QC for Olink NPX measurements.\n\nPeers: \nNora Ahmed; Ryan Brown; Harshitha Rao\n\n\nTopics: \nproteomics; Olink; NPX; batch effects\n\n\nSearchable details\n\nPapers: \nOlink NPX normalization; Proteomics batch correction; Protein QC methods\n\n\nCode keywords: \nOlinkAnalyze; NPX; ComBat; limma; plate effect; LOD; protein QC\n\n\nVideos: \nOlink data overview; NPX QC tutorial; Proteomics batch correction\n\n\nKeywords: \nOlink proteomics NPX plate batch intensity normalization ComBat limma LOD\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject04\nProject 4: Heritability Estimation\nMethods for SNP heritability estimation using HE regression, REML, LDSC, and adjusted HE.\n\nPeers: \nWei Zhang; Lin Chen; Sandra Safo\n\n\nTopics: \nheritability; HE regression; LDSC; REML; variance components\n\n\nSearchable details\n\nPapers: \nHaseman-Elston regression; LDSC heritability; Adjusted HE regression; Variance component models\n\n\nCode keywords: \nHE regression; REML; GCTA; LDSC; AdjHE; PC adjustment; random effects\n\n\nVideos: \nHeritability overview; HE regression derivation; LDSC tutorial\n\n\nKeywords: \nSNP heritability variance components HE LDSC REML GCTA AdjHE PC correction\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject05\nProject 5: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject06\nProject 6: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject07\nProject 7: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject08\nProject 8: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject09\nProject 9: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject10\nProject 10: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject11\nProject 11: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject12\nProject 12: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject13\nProject 13: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject14\nProject 14: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject15\nProject 15: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos\n\n\n\nproject16\nProject 16: Project Title Here\nShort project description goes here.\n\nPeers: \nPeer 1; Peer 2; Peer 3\n\n\nTopics: \ntopic1; topic2; topic3\n\n\nSearchable details\n\nPapers: \nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords: \nR; Quarto; workflow; analysis script; reproducibility\n\n\nVideos: \nProject overview video; Code walkthrough video; Tutorial video\n\n\nKeywords: \nadd custom keywords here for search\n\n\n\nProject page\nPapers\nCode\nVideos"
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project02/code.html#code-repository",
+    "href": "projects/project02/code.html#code-repository",
+    "title": "Project 2: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project02/code.html#reproducibility-notes",
+    "href": "projects/project02/code.html#reproducibility-notes",
+    "title": "Project 2: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project02/videos.html",
+    "href": "projects/project02/videos.html",
+    "title": "Project 2: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project02/videos.html#video-storage-recommendation",
+    "href": "projects/project02/videos.html#video-storage-recommendation",
+    "title": "Project 2: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project05/peers.html",
+    "href": "projects/project05/peers.html",
+    "title": "Project 5: Peers",
+    "section": "",
+    "text": "Project 5: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project05/index.html",
+    "href": "projects/project05/index.html",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project05/index.html#overview",
+    "href": "projects/project05/index.html#overview",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project05/index.html#peers",
+    "href": "projects/project05/index.html#peers",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project05/index.html#papers",
+    "href": "projects/project05/index.html#papers",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project05/index.html#code",
+    "href": "projects/project05/index.html#code",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project05/index.html#videos",
+    "href": "projects/project05/index.html#videos",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project05/index.html#notes",
+    "href": "projects/project05/index.html#notes",
+    "title": "Project 5: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project16/papers.html",
+    "href": "projects/project16/papers.html",
+    "title": "Project 16: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project16/papers.html#key-references",
+    "href": "projects/project16/papers.html#key-references",
+    "title": "Project 16: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project16/code.html",
+    "href": "projects/project16/code.html",
+    "title": "Project 16: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project16/code.html#code-repository",
+    "href": "projects/project16/code.html#code-repository",
+    "title": "Project 16: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project16/code.html#reproducibility-notes",
+    "href": "projects/project16/code.html#reproducibility-notes",
+    "title": "Project 16: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project16/videos.html",
+    "href": "projects/project16/videos.html",
+    "title": "Project 16: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project16/videos.html#video-storage-recommendation",
+    "href": "projects/project16/videos.html#video-storage-recommendation",
+    "title": "Project 16: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project11/peers.html",
+    "href": "projects/project11/peers.html",
+    "title": "Project 11: Peers",
+    "section": "",
+    "text": "Project 11: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project11/index.html",
+    "href": "projects/project11/index.html",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project11/index.html#overview",
+    "href": "projects/project11/index.html#overview",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project11/index.html#peers",
+    "href": "projects/project11/index.html#peers",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project11/index.html#papers",
+    "href": "projects/project11/index.html#papers",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project11/index.html#code",
+    "href": "projects/project11/index.html#code",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project11/index.html#videos",
+    "href": "projects/project11/index.html#videos",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project11/index.html#notes",
+    "href": "projects/project11/index.html#notes",
+    "title": "Project 11: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project10/papers.html",
+    "href": "projects/project10/papers.html",
+    "title": "Project 10: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project10/papers.html#key-references",
+    "href": "projects/project10/papers.html#key-references",
+    "title": "Project 10: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project10/code.html",
+    "href": "projects/project10/code.html",
+    "title": "Project 10: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project10/code.html#code-repository",
+    "href": "projects/project10/code.html#code-repository",
+    "title": "Project 10: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project10/code.html#reproducibility-notes",
+    "href": "projects/project10/code.html#reproducibility-notes",
+    "title": "Project 10: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project10/videos.html",
+    "href": "projects/project10/videos.html",
+    "title": "Project 10: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project10/videos.html#video-storage-recommendation",
+    "href": "projects/project10/videos.html#video-storage-recommendation",
+    "title": "Project 10: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project07/peers.html",
+    "href": "projects/project07/peers.html",
+    "title": "Project 7: Peers",
+    "section": "",
+    "text": "Project 7: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project07/index.html",
+    "href": "projects/project07/index.html",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project07/index.html#overview",
+    "href": "projects/project07/index.html#overview",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project07/index.html#peers",
+    "href": "projects/project07/index.html#peers",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project07/index.html#papers",
+    "href": "projects/project07/index.html#papers",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project07/index.html#code",
+    "href": "projects/project07/index.html#code",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project07/index.html#videos",
+    "href": "projects/project07/index.html#videos",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project07/index.html#notes",
+    "href": "projects/project07/index.html#notes",
+    "title": "Project 7: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project09/papers.html",
+    "href": "projects/project09/papers.html",
+    "title": "Project 9: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project09/papers.html#key-references",
+    "href": "projects/project09/papers.html#key-references",
+    "title": "Project 9: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project09/code.html",
+    "href": "projects/project09/code.html",
+    "title": "Project 9: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project09/code.html#code-repository",
+    "href": "projects/project09/code.html#code-repository",
+    "title": "Project 9: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project09/code.html#reproducibility-notes",
+    "href": "projects/project09/code.html#reproducibility-notes",
+    "title": "Project 9: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project09/videos.html",
+    "href": "projects/project09/videos.html",
+    "title": "Project 9: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project09/videos.html#video-storage-recommendation",
+    "href": "projects/project09/videos.html#video-storage-recommendation",
+    "title": "Project 9: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project08/peers.html",
+    "href": "projects/project08/peers.html",
+    "title": "Project 8: Peers",
+    "section": "",
+    "text": "Project 8: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project08/index.html",
+    "href": "projects/project08/index.html",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project08/index.html#overview",
+    "href": "projects/project08/index.html#overview",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project08/index.html#peers",
+    "href": "projects/project08/index.html#peers",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project08/index.html#papers",
+    "href": "projects/project08/index.html#papers",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project08/index.html#code",
+    "href": "projects/project08/index.html#code",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project08/index.html#videos",
+    "href": "projects/project08/index.html#videos",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project08/index.html#notes",
+    "href": "projects/project08/index.html#notes",
+    "title": "Project 8: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project06/papers.html",
+    "href": "projects/project06/papers.html",
+    "title": "Project 6: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project06/papers.html#key-references",
+    "href": "projects/project06/papers.html#key-references",
+    "title": "Project 6: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project06/code.html",
+    "href": "projects/project06/code.html",
+    "title": "Project 6: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project06/code.html#code-repository",
+    "href": "projects/project06/code.html#code-repository",
+    "title": "Project 6: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project06/code.html#reproducibility-notes",
+    "href": "projects/project06/code.html#reproducibility-notes",
+    "title": "Project 6: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project06/videos.html",
+    "href": "projects/project06/videos.html",
+    "title": "Project 6: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project06/videos.html#video-storage-recommendation",
+    "href": "projects/project06/videos.html#video-storage-recommendation",
+    "title": "Project 6: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project01/peers.html",
+    "href": "projects/project01/peers.html",
+    "title": "Project 1: Peers",
+    "section": "",
+    "text": "Project 1: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project01/index.html",
+    "href": "projects/project01/index.html",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project01/index.html#overview",
+    "href": "projects/project01/index.html#overview",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project01/index.html#peers",
+    "href": "projects/project01/index.html#peers",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project01/index.html#papers",
+    "href": "projects/project01/index.html#papers",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project01/index.html#code",
+    "href": "projects/project01/index.html#code",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project01/index.html#videos",
+    "href": "projects/project01/index.html#videos",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project01/index.html#notes",
+    "href": "projects/project01/index.html#notes",
+    "title": "Project 1: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project12/papers.html",
+    "href": "projects/project12/papers.html",
+    "title": "Project 12: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project12/papers.html#key-references",
+    "href": "projects/project12/papers.html#key-references",
+    "title": "Project 12: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project12/code.html",
+    "href": "projects/project12/code.html",
+    "title": "Project 12: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project12/code.html#code-repository",
+    "href": "projects/project12/code.html#code-repository",
+    "title": "Project 12: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project12/code.html#reproducibility-notes",
+    "href": "projects/project12/code.html#reproducibility-notes",
+    "title": "Project 12: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project12/videos.html",
+    "href": "projects/project12/videos.html",
+    "title": "Project 12: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project12/videos.html#video-storage-recommendation",
+    "href": "projects/project12/videos.html#video-storage-recommendation",
+    "title": "Project 12: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project15/peers.html",
+    "href": "projects/project15/peers.html",
+    "title": "Project 15: Peers",
+    "section": "",
+    "text": "Project 15: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project15/index.html",
+    "href": "projects/project15/index.html",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project15/index.html#overview",
+    "href": "projects/project15/index.html#overview",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project15/index.html#peers",
+    "href": "projects/project15/index.html#peers",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project15/index.html#papers",
+    "href": "projects/project15/index.html#papers",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project15/index.html#code",
+    "href": "projects/project15/index.html#code",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project15/index.html#videos",
+    "href": "projects/project15/index.html#videos",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project15/index.html#notes",
+    "href": "projects/project15/index.html#notes",
+    "title": "Project 15: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project14/papers.html",
+    "href": "projects/project14/papers.html",
+    "title": "Project 14: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project14/papers.html#key-references",
+    "href": "projects/project14/papers.html#key-references",
+    "title": "Project 14: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project14/code.html",
+    "href": "projects/project14/code.html",
+    "title": "Project 14: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project14/code.html#code-repository",
+    "href": "projects/project14/code.html#code-repository",
+    "title": "Project 14: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project14/code.html#reproducibility-notes",
+    "href": "projects/project14/code.html#reproducibility-notes",
+    "title": "Project 14: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project14/videos.html",
+    "href": "projects/project14/videos.html",
+    "title": "Project 14: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project14/videos.html#video-storage-recommendation",
+    "href": "projects/project14/videos.html#video-storage-recommendation",
+    "title": "Project 14: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project13/peers.html",
+    "href": "projects/project13/peers.html",
+    "title": "Project 13: Peers",
+    "section": "",
+    "text": "Project 13: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project13/index.html",
+    "href": "projects/project13/index.html",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project13/index.html#overview",
+    "href": "projects/project13/index.html#overview",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project13/index.html#peers",
+    "href": "projects/project13/index.html#peers",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project13/index.html#papers",
+    "href": "projects/project13/index.html#papers",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project13/index.html#code",
+    "href": "projects/project13/index.html#code",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project13/index.html#videos",
+    "href": "projects/project13/index.html#videos",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project13/index.html#notes",
+    "href": "projects/project13/index.html#notes",
+    "title": "Project 13: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project13/videos.html",
+    "href": "projects/project13/videos.html",
+    "title": "Project 13: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project13/videos.html#video-storage-recommendation",
+    "href": "projects/project13/videos.html#video-storage-recommendation",
+    "title": "Project 13: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project13/code.html",
+    "href": "projects/project13/code.html",
+    "title": "Project 13: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project13/code.html#code-repository",
+    "href": "projects/project13/code.html#code-repository",
+    "title": "Project 13: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project13/code.html#reproducibility-notes",
+    "href": "projects/project13/code.html#reproducibility-notes",
+    "title": "Project 13: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project13/papers.html",
+    "href": "projects/project13/papers.html",
+    "title": "Project 13: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project13/papers.html#key-references",
+    "href": "projects/project13/papers.html#key-references",
+    "title": "Project 13: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project14/index.html",
+    "href": "projects/project14/index.html",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project14/index.html#overview",
+    "href": "projects/project14/index.html#overview",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project14/index.html#peers",
+    "href": "projects/project14/index.html#peers",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project14/index.html#papers",
+    "href": "projects/project14/index.html#papers",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project14/index.html#code",
+    "href": "projects/project14/index.html#code",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project14/index.html#videos",
+    "href": "projects/project14/index.html#videos",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project14/index.html#notes",
+    "href": "projects/project14/index.html#notes",
+    "title": "Project 14: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project14/peers.html",
+    "href": "projects/project14/peers.html",
+    "title": "Project 14: Peers",
+    "section": "",
+    "text": "Project 14: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project15/videos.html",
+    "href": "projects/project15/videos.html",
+    "title": "Project 15: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project15/videos.html#video-storage-recommendation",
+    "href": "projects/project15/videos.html#video-storage-recommendation",
+    "title": "Project 15: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project15/code.html",
+    "href": "projects/project15/code.html",
+    "title": "Project 15: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project15/code.html#code-repository",
+    "href": "projects/project15/code.html#code-repository",
+    "title": "Project 15: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project15/code.html#reproducibility-notes",
+    "href": "projects/project15/code.html#reproducibility-notes",
+    "title": "Project 15: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project15/papers.html",
+    "href": "projects/project15/papers.html",
+    "title": "Project 15: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project15/papers.html#key-references",
+    "href": "projects/project15/papers.html#key-references",
+    "title": "Project 15: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project12/index.html",
+    "href": "projects/project12/index.html",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project12/index.html#overview",
+    "href": "projects/project12/index.html#overview",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project12/index.html#peers",
+    "href": "projects/project12/index.html#peers",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project12/index.html#papers",
+    "href": "projects/project12/index.html#papers",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project12/index.html#code",
+    "href": "projects/project12/index.html#code",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project12/index.html#videos",
+    "href": "projects/project12/index.html#videos",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project12/index.html#notes",
+    "href": "projects/project12/index.html#notes",
+    "title": "Project 12: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project12/peers.html",
+    "href": "projects/project12/peers.html",
+    "title": "Project 12: Peers",
+    "section": "",
+    "text": "Project 12: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project01/videos.html",
+    "href": "projects/project01/videos.html",
+    "title": "Project 1: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project01/videos.html#video-storage-recommendation",
+    "href": "projects/project01/videos.html#video-storage-recommendation",
+    "title": "Project 1: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project01/code.html",
+    "href": "projects/project01/code.html",
+    "title": "Project 1: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project01/code.html#code-repository",
+    "href": "projects/project01/code.html#code-repository",
+    "title": "Project 1: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project01/code.html#reproducibility-notes",
+    "href": "projects/project01/code.html#reproducibility-notes",
+    "title": "Project 1: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project01/papers.html",
+    "href": "projects/project01/papers.html",
+    "title": "Project 1: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project01/papers.html#key-references",
+    "href": "projects/project01/papers.html#key-references",
+    "title": "Project 1: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project06/index.html",
+    "href": "projects/project06/index.html",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project06/index.html#overview",
+    "href": "projects/project06/index.html#overview",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project06/index.html#peers",
+    "href": "projects/project06/index.html#peers",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project06/index.html#papers",
+    "href": "projects/project06/index.html#papers",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project06/index.html#code",
+    "href": "projects/project06/index.html#code",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project06/index.html#videos",
+    "href": "projects/project06/index.html#videos",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project06/index.html#notes",
+    "href": "projects/project06/index.html#notes",
+    "title": "Project 6: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project06/peers.html",
+    "href": "projects/project06/peers.html",
+    "title": "Project 6: Peers",
+    "section": "",
+    "text": "Project 6: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project08/videos.html",
+    "href": "projects/project08/videos.html",
+    "title": "Project 8: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project08/videos.html#video-storage-recommendation",
+    "href": "projects/project08/videos.html#video-storage-recommendation",
+    "title": "Project 8: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project08/code.html",
+    "href": "projects/project08/code.html",
+    "title": "Project 8: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project08/code.html#code-repository",
+    "href": "projects/project08/code.html#code-repository",
+    "title": "Project 8: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project08/code.html#reproducibility-notes",
+    "href": "projects/project08/code.html#reproducibility-notes",
+    "title": "Project 8: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project08/papers.html",
+    "href": "projects/project08/papers.html",
+    "title": "Project 8: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project08/papers.html#key-references",
+    "href": "projects/project08/papers.html#key-references",
+    "title": "Project 8: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project09/index.html",
+    "href": "projects/project09/index.html",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project09/index.html#overview",
+    "href": "projects/project09/index.html#overview",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project09/index.html#peers",
+    "href": "projects/project09/index.html#peers",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project09/index.html#papers",
+    "href": "projects/project09/index.html#papers",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project09/index.html#code",
+    "href": "projects/project09/index.html#code",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project09/index.html#videos",
+    "href": "projects/project09/index.html#videos",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project09/index.html#notes",
+    "href": "projects/project09/index.html#notes",
+    "title": "Project 9: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project09/peers.html",
+    "href": "projects/project09/peers.html",
+    "title": "Project 9: Peers",
+    "section": "",
+    "text": "Project 9: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project07/videos.html",
+    "href": "projects/project07/videos.html",
+    "title": "Project 7: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project07/videos.html#video-storage-recommendation",
+    "href": "projects/project07/videos.html#video-storage-recommendation",
+    "title": "Project 7: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project07/code.html",
+    "href": "projects/project07/code.html",
+    "title": "Project 7: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project07/code.html#code-repository",
+    "href": "projects/project07/code.html#code-repository",
+    "title": "Project 7: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project07/code.html#reproducibility-notes",
+    "href": "projects/project07/code.html#reproducibility-notes",
+    "title": "Project 7: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project07/papers.html",
+    "href": "projects/project07/papers.html",
+    "title": "Project 7: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project07/papers.html#key-references",
+    "href": "projects/project07/papers.html#key-references",
+    "title": "Project 7: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project10/index.html",
+    "href": "projects/project10/index.html",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project10/index.html#overview",
+    "href": "projects/project10/index.html#overview",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project10/index.html#peers",
+    "href": "projects/project10/index.html#peers",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project10/index.html#papers",
+    "href": "projects/project10/index.html#papers",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project10/index.html#code",
+    "href": "projects/project10/index.html#code",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project10/index.html#videos",
+    "href": "projects/project10/index.html#videos",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project10/index.html#notes",
+    "href": "projects/project10/index.html#notes",
+    "title": "Project 10: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project10/peers.html",
+    "href": "projects/project10/peers.html",
+    "title": "Project 10: Peers",
+    "section": "",
+    "text": "Project 10: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project11/videos.html",
+    "href": "projects/project11/videos.html",
+    "title": "Project 11: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project11/videos.html#video-storage-recommendation",
+    "href": "projects/project11/videos.html#video-storage-recommendation",
+    "title": "Project 11: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project11/code.html",
+    "href": "projects/project11/code.html",
+    "title": "Project 11: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project11/code.html#code-repository",
+    "href": "projects/project11/code.html#code-repository",
+    "title": "Project 11: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project11/code.html#reproducibility-notes",
+    "href": "projects/project11/code.html#reproducibility-notes",
+    "title": "Project 11: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project11/papers.html",
+    "href": "projects/project11/papers.html",
+    "title": "Project 11: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project11/papers.html#key-references",
+    "href": "projects/project11/papers.html#key-references",
+    "title": "Project 11: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project16/index.html",
+    "href": "projects/project16/index.html",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project16/index.html#overview",
+    "href": "projects/project16/index.html#overview",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project16/index.html#peers",
+    "href": "projects/project16/index.html#peers",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project16/index.html#papers",
+    "href": "projects/project16/index.html#papers",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project16/index.html#code",
+    "href": "projects/project16/index.html#code",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project16/index.html#videos",
+    "href": "projects/project16/index.html#videos",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project16/index.html#notes",
+    "href": "projects/project16/index.html#notes",
+    "title": "Project 16: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project16/peers.html",
+    "href": "projects/project16/peers.html",
+    "title": "Project 16: Peers",
+    "section": "",
+    "text": "Project 16: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project05/videos.html",
+    "href": "projects/project05/videos.html",
+    "title": "Project 5: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project05/videos.html#video-storage-recommendation",
+    "href": "projects/project05/videos.html#video-storage-recommendation",
+    "title": "Project 5: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project05/code.html",
+    "href": "projects/project05/code.html",
+    "title": "Project 5: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project05/code.html#code-repository",
+    "href": "projects/project05/code.html#code-repository",
+    "title": "Project 5: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project05/code.html#reproducibility-notes",
+    "href": "projects/project05/code.html#reproducibility-notes",
+    "title": "Project 5: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project05/papers.html",
+    "href": "projects/project05/papers.html",
+    "title": "Project 5: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project05/papers.html#key-references",
+    "href": "projects/project05/papers.html#key-references",
+    "title": "Project 5: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project02/index.html",
+    "href": "projects/project02/index.html",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project02/index.html#overview",
+    "href": "projects/project02/index.html#overview",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project02/index.html#peers",
+    "href": "projects/project02/index.html#peers",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project02/index.html#papers",
+    "href": "projects/project02/index.html#papers",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project02/index.html#code",
+    "href": "projects/project02/index.html#code",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project02/index.html#videos",
+    "href": "projects/project02/index.html#videos",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project02/index.html#notes",
+    "href": "projects/project02/index.html#notes",
+    "title": "Project 2: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project02/peers.html",
+    "href": "projects/project02/peers.html",
+    "title": "Project 2: Peers",
+    "section": "",
+    "text": "Project 2: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects/project03/videos.html",
+    "href": "projects/project03/videos.html",
+    "title": "Project 3: Videos",
+    "section": "",
+    "text": "Video Title\nType\nPresenter\nDate\nLink\nNotes\n\n\n\n\nIntro video\nOverview\nPresenter name\n2026-01-01\n\nShort description\n\n\nCode walkthrough\nTutorial\nPresenter name\n2026-01-01\n\nShort description\n\n\n\n\n\nFor large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project03/videos.html#video-storage-recommendation",
+    "href": "projects/project03/videos.html#video-storage-recommendation",
+    "title": "Project 3: Videos",
+    "section": "",
+    "text": "For large videos, use YouTube unlisted, Google Drive, Box, or institutional storage, and paste the link here."
+  },
+  {
+    "objectID": "projects/project03/code.html",
+    "href": "projects/project03/code.html",
+    "title": "Project 3: Code",
+    "section": "",
+    "text": "Code / Script\nPurpose\nLanguage\nFolder or Link\nNotes\n\n\n\n\nanalysis.R\nMain analysis script\nR\n\n\n\n\nqc_pipeline.R\nQC pipeline\nR\n\n\n\n\nREADME.md\nCode documentation\nMarkdown\n\n\n\n\n\n\n\nAdd GitHub folder or external repository links here.\n\n\n\n\nRequired R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project03/code.html#code-repository",
+    "href": "projects/project03/code.html#code-repository",
+    "title": "Project 3: Code",
+    "section": "",
+    "text": "Add GitHub folder or external repository links here."
+  },
+  {
+    "objectID": "projects/project03/code.html#reproducibility-notes",
+    "href": "projects/project03/code.html#reproducibility-notes",
+    "title": "Project 3: Code",
+    "section": "",
+    "text": "Required R packages:\nInput data:\nOutput files:\nHow to run:"
+  },
+  {
+    "objectID": "projects/project03/papers.html",
+    "href": "projects/project03/papers.html",
+    "title": "Project 3: Papers",
+    "section": "",
+    "text": "Paper Title\nAuthors\nYear\nJournal / Venue\nLink\nNotes\n\n\n\n\nPaper title here\nAuthor list\n2026\nJournal name\n\nShort note\n\n\nAnother paper\nAuthor list\n2025\nJournal name\n\nShort note\n\n\n\n\n\n\nAdd important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project03/papers.html#key-references",
+    "href": "projects/project03/papers.html#key-references",
+    "title": "Project 3: Papers",
+    "section": "",
+    "text": "Add important papers here.\nAdd DOI, PubMed, arXiv, or PDF links when available."
+  },
+  {
+    "objectID": "projects/project04/index.html",
+    "href": "projects/project04/index.html",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project.\n\n\n\nSee peers.md.\n\n\n\nSee papers.md.\n\n\n\nSee code.md.\n\n\n\nSee videos.md.\n\n\n\nAdd any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project04/index.html#overview",
+    "href": "projects/project04/index.html#overview",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project."
+  },
+  {
+    "objectID": "projects/project04/index.html#peers",
+    "href": "projects/project04/index.html#peers",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "See peers.md."
+  },
+  {
+    "objectID": "projects/project04/index.html#papers",
+    "href": "projects/project04/index.html#papers",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "See papers.md."
+  },
+  {
+    "objectID": "projects/project04/index.html#code",
+    "href": "projects/project04/index.html#code",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "See code.md."
+  },
+  {
+    "objectID": "projects/project04/index.html#videos",
+    "href": "projects/project04/index.html#videos",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "See videos.md."
+  },
+  {
+    "objectID": "projects/project04/index.html#notes",
+    "href": "projects/project04/index.html#notes",
+    "title": "Project 4: Project Title Here",
+    "section": "",
+    "text": "Add any project-specific notes here."
+  },
+  {
+    "objectID": "projects/project04/peers.html",
+    "href": "projects/project04/peers.html",
+    "title": "Project 4: Peers",
+    "section": "",
+    "text": "Project 4: Peers\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nCollaborator\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Project catalog\nAll projects\nA fuller project directory with quick links to collaborators, papers, code, and videos.\n\n\n\n\n\n\n\nproject01\nProject 1: Genetic QC Pipeline\nA reproducible quality-control workflow for genotype data, including missingness, HWE, MAF, sex checks, ancestry checks, and relatedness.\n\nActive\n\n\n\nPeers\nAlice Smith; John Doe; Maria Chen\n\n\nTopics\nGenetics; QC; PLINK; Relatedness\n\n\nPapers\nGenotype quality control best practices; PC-AiR ancestry inference; PC-Relate relatedness estimation\n\n\nCode keywords\nPLINK; KING; PC-AiR; PC-Relate; HWE; MAF; missingness; sex check\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject02\nProject 2: Imaging Genetics\nA workflow connecting brain imaging phenotypes with genomic variation, including site adjustment and reproducible GWAS workflows.\n\nPlanning\n\n\n\nPeers\nDavid Lee; Priya Shah; Emily Wilson\n\n\nTopics\nMRI; GWAS; Brain phenotypes; Imaging genetics\n\n\nPapers\nImaging genetics methods; Brain phenotype GWAS; Multi-site neuroimaging harmonization\n\n\nCode keywords\nMRI phenotypes; GWAS; covariate adjustment; site effects; batch correction\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject03\nProject 3: Olink Proteomics\nProteomics data processing and QC for Olink NPX measurements, with attention to plate effects, normalization, and reproducibility.\n\nActive\n\n\n\nPeers\nNora Ahmed; Ryan Brown; Harshitha Rao\n\n\nTopics\nOlink; Proteomics; NPX; Batch effects\n\n\nPapers\nOlink NPX normalization; Proteomics batch correction; Protein QC methods\n\n\nCode keywords\nOlinkAnalyze; NPX; ComBat; limma; plate effect; LOD; protein QC\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject04\nProject 4: Heritability Estimation\nMethods for SNP heritability estimation using HE regression, REML, LDSC, and adjusted HE approaches.\n\nDrafting\n\n\n\nPeers\nWei Zhang; Lin Chen; Sandra Safo\n\n\nTopics\nHeritability; HE regression; LDSC; REML\n\n\nPapers\nHaseman-Elston regression; LDSC heritability; Adjusted HE regression; Variance component models\n\n\nCode keywords\nHE regression; REML; GCTA; LDSC; AdjHE; PC adjustment; random effects\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject05\nProject 5: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject06\nProject 6: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject07\nProject 7: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject08\nProject 8: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject09\nProject 9: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject10\nProject 10: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject11\nProject 11: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject12\nProject 12: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject13\nProject 13: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject14\nProject 14: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject15\nProject 15: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos\n\n\n\n\n\nproject16\nProject 16: Project Title Here\nShort project description goes here. Add the scientific goal, data source, workflow, and main deliverables.\n\nNot started\n\n\n\nPeers\nPeer 1; Peer 2; Peer 3\n\n\nTopics\nTopic 1; Topic 2; Topic 3\n\n\nPapers\nMain paper title; Background paper title; Methods paper title\n\n\nCode keywords\nR; Quarto; workflow; analysis script; reproducibility\n\n\n\nOpen overview\nPeers\nPapers\nCode\nVideos"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n\n\n\nThis website is generated with Quarto and hosted on GitHub Pages. Project metadata live in data/projects.csv, while detailed content lives in Markdown files."
+  },
+  {
+    "objectID": "about.html#how-to-update-this-site",
+    "href": "about.html#how-to-update-this-site",
+    "title": "About",
+    "section": "How to update this site",
+    "text": "How to update this site\n\nEdit data/projects.csv to update searchable metadata.\nEdit project Markdown files inside projects/projectXX/.\nRender the website:\n\nquarto render\n\nCommit and push:\n\ngit add .\ngit commit -m \"Update project website\"\ngit push"
+  },
+  {
+    "objectID": "about.html#where-content-lives",
+    "href": "about.html#where-content-lives",
+    "title": "About",
+    "section": "Where content lives",
+    "text": "Where content lives\n\n\n\nContent\nFile location\n\n\n\n\nSearch metadata\ndata/projects.csv\n\n\nProject overview\nprojects/projectXX/index.md\n\n\nPeers\nprojects/projectXX/peers.md\n\n\nPapers\nprojects/projectXX/papers.md\n\n\nCode\nprojects/projectXX/code.md\n\n\nVideos\nprojects/projectXX/videos.md"
+  },
+  {
+    "objectID": "project_page_templates/index.html",
+    "href": "project_page_templates/index.html",
+    "title": "Project XX: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project here. Describe the scientific goal, data source, workflow, and intended outputs.\n\n\n\n\nCollaborators, peer reviewers, advisors, and contributors.\nView peer list\n\n\n\nCore references, manuscripts, preprints, and background reading.\nView papers\n\n\n\nAnalysis scripts, workflows, GitHub folders, and reproducibility notes.\nView code\n\n\n\nLectures, demos, tutorials, and recorded presentations.\nView videos\n\n\n\n\n\n\n\n\n\n\n\n\nItem\nStatus\nNotes\n\n\n\n\nPapers added\nNot started\nAdd DOI, PubMed, arXiv, or PDF links\n\n\nCode added\nNot started\nAdd GitHub folders or script names\n\n\nVideos added\nNot started\nAdd unlisted YouTube, Drive, Box, or institutional links\n\n\nPeer list finalized\nNot started\nAdd collaborators and roles\n\n\n\n\n\n\nAdd project-specific notes here."
+  },
+  {
+    "objectID": "project_page_templates/index.html#overview",
+    "href": "project_page_templates/index.html#overview",
+    "title": "Project XX: Project Title Here",
+    "section": "",
+    "text": "Write a short description of this project here. Describe the scientific goal, data source, workflow, and intended outputs."
+  },
+  {
+    "objectID": "project_page_templates/index.html#project-status",
+    "href": "project_page_templates/index.html#project-status",
+    "title": "Project XX: Project Title Here",
+    "section": "",
+    "text": "Item\nStatus\nNotes\n\n\n\n\nPapers added\nNot started\nAdd DOI, PubMed, arXiv, or PDF links\n\n\nCode added\nNot started\nAdd GitHub folders or script names\n\n\nVideos added\nNot started\nAdd unlisted YouTube, Drive, Box, or institutional links\n\n\nPeer list finalized\nNot started\nAdd collaborators and roles"
+  },
+  {
+    "objectID": "project_page_templates/index.html#notes",
+    "href": "project_page_templates/index.html#notes",
+    "title": "Project XX: Project Title Here",
+    "section": "",
+    "text": "Add project-specific notes here."
+  },
+  {
+    "objectID": "project_page_templates/peers.html",
+    "href": "project_page_templates/peers.html",
+    "title": "Peers",
+    "section": "",
+    "text": "Use this page to list collaborators, peer reviewers, advisors, and contributors.\n\n\n\n\nName\nRole\nInstitution\nEmail or Link\nNotes\n\n\n\n\nPeer 1\nCollaborator\nInstitution\n\n\n\n\nPeer 2\nAnalyst\nInstitution\n\n\n\n\nPeer 3\nAdvisor\nInstitution"
+  },
+  {
+    "objectID": "project_page_templates/peers.html#project-peers-and-collaborators",
+    "href": "project_page_templates/peers.html#project-peers-and-collaborators",
+    "title": "Peers",
+    "section": "",
+    "text": "Use this page to list collaborators, peer reviewers, advisors, and contributors."
   }
 ]

@@ -3,8 +3,9 @@ project:
   output-dir: docs
 
 website:
-  title: "Project Search Repository"
+  title: "Project Repository"
   navbar:
+    pinned: true
     left:
       - href: index.qmd
         text: Home
@@ -12,9 +13,13 @@ website:
         text: Projects
       - href: about.qmd
         text: About
+    right:
+      - text: GitHub
+        href: https://github.com/saonlib/project-search-website
 
 format:
   html:
     theme: cosmo
     css: assets/css/styles.css
-    toc: true
+    toc: false
+    page-layout: full
