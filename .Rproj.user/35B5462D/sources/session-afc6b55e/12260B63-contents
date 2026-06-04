@@ -1,0 +1,571 @@
+#!/usr/bin/env Rscript
+
+options(stringsAsFactors = FALSE, warn = 1)
+
+usage <- function() {
+  cat(
+    paste(
+      "Usage:",
+      "  Rscript build_cnv_delivery.R [--input-root PATH] [--output-file PATH]",
+      "                                [--keep-source-plate] [--strip-output-sample-suffix]",
+      "",
+      "Description:",
+      "  Finds plate folders containing Bookmark_Analysis_AllSamples.txt and CN_Metrics.csv,",
+      "  joins the files within each plate by sample ID, combines all plates, and writes",
+      "  one project-level CNV delivery CSV.",
+      "",
+      "Options:",
+      "  --input-root PATH                 Root directory to search recursively. Default: .",
+      "  --output-file PATH                Output CSV path. Default: cnv_calls_combined.csv",
+      "  --keep-source-plate               Add a source_plate column to the output.",
+      "  --strip-output-sample-suffix      Remove a trailing [n] suffix from sample_id in output.",
+      "  --help                            Show this message.",
+      sep = "\n"
+    )
+  )
+}
+
+parse_args <- function(args) {
+  opts <- list(
+    input_root = ".",
+    output_file = "cnv_calls_combined.csv",
+    keep_source_plate = FALSE,
+    strip_output_sample_suffix = FALSE
+  )
+
+  i <- 1L
+  while (i <= length(args)) {
+    arg <- args[[i]]
+    if (arg == "--input-root") {
+      i <- i + 1L
+      if (i > length(args)) stop("--input-root requires a value")
+      opts$input_root <- args[[i]]
+    } else if (arg == "--output-file") {
+      i <- i + 1L
+      if (i > length(args)) stop("--output-file requires a value")
+      opts$output_file <- args[[i]]
+    } else if (arg == "--keep-source-plate") {
+      opts$keep_source_plate <- TRUE
+    } else if (arg == "--strip-output-sample-suffix") {
+      opts$strip_output_sample_suffix <- TRUE
+    } else if (arg == "--help") {
+      usage()
+      quit(save = "no", status = 0L)
+    } else {
+      stop(sprintf("Unknown argument: %s", arg))
+    }
+    i <- i + 1L
+  }
+
+  opts
+}
+
+normalize_name <- function(x) {
+  x <- trimws(as.character(x))
+  x[is.na(x)] <- ""
+  x <- tolower(x)
+  x <- gsub("[^a-z0-9]+", "_", x)
+  x <- gsub("^_+|_+$", "", x)
+  x
+}
+
+clean_sample_id <- function(x) {
+  x <- as.character(x)
+  x[is.na(x)] <- ""
+  x <- iconv(x, from = "", to = "UTF-8", sub = "")
+  x[is.na(x)] <- ""
+  invisible_chars <- intToUtf8(c(
+    0x00A0, 0x2007, 0x202F, 0x200B, 0x200C, 0x200D, 0xFEFF
+  ))
+  x <- gsub(sprintf("[%s]", invisible_chars), "", x, perl = TRUE)
+  x <- trimws(x)
+  x <- gsub("[[:space:]]+", "", x, perl = TRUE)
+  x
+}
+
+normalize_sample_id_for_join <- function(x) {
+  x <- clean_sample_id(x)
+  x <- sub("\\[[0-9]+\\]$", "", x)
+  x
+}
+
+strip_sample_suffix <- function(x) {
+  x <- clean_sample_id(x)
+  sub("\\[[0-9]+\\]$", "", x)
+}
+
+is_blank <- function(x) {
+  is.na(x) | trimws(as.character(x)) == ""
+}
+
+fill_forward <- function(x) {
+  out <- as.character(x)
+  last <- ""
+  for (i in seq_along(out)) {
+    if (is_blank(out[[i]])) {
+      out[[i]] <- last
+    } else {
+      last <- out[[i]]
+    }
+  }
+  out
+}
+
+is_numeric_like <- function(x) {
+  x <- trimws(as.character(x))
+  x != "" & grepl("^[+-]?[0-9]*\\.?[0-9]+([eE][+-]?[0-9]+)?$", x)
+}
+
+is_data_like_row <- function(x) {
+  values <- trimws(as.character(x))
+  if (length(values) <= 1L) {
+    return(FALSE)
+  }
+  payload <- values[-1L]
+  payload <- payload[payload != "" & !is.na(payload)]
+  if (length(payload) == 0L) {
+    return(FALSE)
+  }
+  mean(is_numeric_like(payload)) >= 0.5
+}
+
+find_first_existing <- function(path, patterns) {
+  files <- list.files(path, full.names = TRUE, recursive = FALSE, all.files = FALSE)
+  hits <- character()
+  for (pattern in patterns) {
+    matches <- files[grepl(pattern, basename(files), ignore.case = TRUE)]
+    if (length(matches) > 0L) {
+      hits <- c(hits, matches)
+    }
+  }
+  if (length(hits) == 0L) {
+    return(NA_character_)
+  }
+  unique(hits)[[1L]]
+}
+
+derive_plate_name <- function(plate_dir) {
+  current_name <- basename(plate_dir)
+  generic_names <- c("qc_report", "results", "output", "exports", "files")
+  if (tolower(current_name) %in% generic_names) {
+    parent_name <- basename(dirname(plate_dir))
+    if (!is.na(parent_name) && nzchar(parent_name) && parent_name != ".") {
+      return(parent_name)
+    }
+  }
+  current_name
+}
+
+read_delimited_loose <- function(file, sep) {
+  read.table(
+    file = file,
+    sep = sep,
+    header = TRUE,
+    quote = "\"",
+    comment.char = "",
+    fill = TRUE,
+    check.names = FALSE,
+    stringsAsFactors = FALSE
+  )
+}
+
+read_metrics_table <- function(file) {
+  raw <- read.csv(
+    file,
+    header = FALSE,
+    check.names = FALSE,
+    stringsAsFactors = FALSE,
+    fill = TRUE
+  )
+
+  raw[] <- lapply(raw, function(col) {
+    col <- as.character(col)
+    col[is.na(col)] <- ""
+    col
+  })
+
+  n_rows <- nrow(raw)
+  if (n_rows < 2L) {
+    stop(sprintf("CN metrics file looks too short: %s", file))
+  }
+
+  header_rows <- 1L
+  max_header_rows <- min(3L, n_rows - 1L)
+  if (max_header_rows >= 2L) {
+    for (idx in 2:max_header_rows) {
+      if (!is_data_like_row(raw[idx, , drop = TRUE])) {
+        header_rows <- idx
+      } else {
+        break
+      }
+    }
+  }
+
+  header_matrix <- as.matrix(raw[seq_len(header_rows), , drop = FALSE])
+  if (header_rows > 1L) {
+    for (row_idx in seq_len(nrow(header_matrix))) {
+      header_matrix[row_idx, ] <- fill_forward(header_matrix[row_idx, ])
+    }
+  }
+
+  combined_headers <- apply(header_matrix, 2, function(col) {
+    pieces <- trimws(as.character(col))
+    pieces <- pieces[pieces != ""]
+    if (length(pieces) == 0L) {
+      return("")
+    }
+    paste(pieces, collapse = "_")
+  })
+
+  norm_headers <- make.unique(normalize_name(combined_headers), sep = "_")
+  data <- raw[-seq_len(header_rows), , drop = FALSE]
+  colnames(data) <- norm_headers
+
+  # Drop completely empty rows and columns created by uneven CSV lines.
+  keep_cols <- vapply(data, function(col) any(trimws(col) != ""), logical(1))
+  data <- data[, keep_cols, drop = FALSE]
+  keep_rows <- apply(data, 1, function(row) any(trimws(as.character(row)) != ""))
+  data <- data[keep_rows, , drop = FALSE]
+
+  data
+}
+
+match_column <- function(norm_names, candidates, file_label) {
+  for (candidate in candidates) {
+    idx <- which(norm_names == normalize_name(candidate))
+    if (length(idx) > 0L) {
+      return(idx[[1L]])
+    }
+  }
+  stop(sprintf(
+    "Could not find any of these columns in %s: %s",
+    file_label,
+    paste(candidates, collapse = ", ")
+  ))
+}
+
+match_metric_column <- function(norm_names, metric, stat) {
+  names_vec <- norm_names
+  metric_aliases <- switch(
+    metric,
+    logr = c("logr", "log_r"),
+    baf = c("baf", "ballele", "b_allele", "ballelefreq", "b_allele_freq"),
+    c(metric)
+  )
+
+  stat_aliases <- switch(
+    stat,
+    mean = c("mean", "avg", "average"),
+    dev = c("dev", "sd", "stdev", "std"),
+    c(stat)
+  )
+
+  all_aliases <- c("all", "overall", "allsamples")
+
+  has_any_alias <- function(x, aliases) {
+    Reduce(`|`, lapply(aliases, function(alias) grepl(alias, x, fixed = TRUE)))
+  }
+
+  candidates <- names_vec[
+    has_any_alias(names_vec, metric_aliases) &
+      has_any_alias(names_vec, stat_aliases) &
+      has_any_alias(names_vec, all_aliases)
+  ]
+  if (length(candidates) > 0L) {
+    return(candidates[[1L]])
+  }
+
+  fallback <- names_vec[
+    has_any_alias(names_vec, metric_aliases) &
+      has_any_alias(names_vec, stat_aliases)
+  ]
+  if (length(fallback) > 0L) {
+    warning(sprintf(
+      "Falling back to %s for %s %s because no '*all*' column was found.",
+      fallback[[1L]], metric, stat
+    ))
+    return(fallback[[1L]])
+  }
+
+  stop(sprintf(
+    "Could not find a CN metrics column for metric='%s' stat='%s'. Available columns: %s",
+    metric, stat, paste(names_vec, collapse = ", ")
+  ))
+}
+
+extract_cnv_confidence <- function(comment) {
+  comment <- as.character(comment)
+  hit <- regexpr("CNV\\s*Confidence\\s*:\\s*([0-9.]+)", comment, ignore.case = TRUE, perl = TRUE)
+  out <- rep(NA_real_, length(comment))
+  matched <- hit > 0L
+  if (any(matched)) {
+    values <- regmatches(comment, hit)
+    values <- sub(".*:\\s*", "", values)
+    out[matched] <- suppressWarnings(as.numeric(values))
+  }
+  out
+}
+
+deduplicate_metrics <- function(metrics_df, plate_name, metrics_file) {
+  dup_keys <- unique(metrics_df$join_key[duplicated(metrics_df$join_key)])
+  if (length(dup_keys) == 0L) {
+    return(metrics_df)
+  }
+
+  compare_cols <- setdiff(colnames(metrics_df), "join_key")
+  exact_duplicate_keys <- character()
+  conflicting_duplicate_keys <- character()
+  kept_rows <- vector("list", length = length(dup_keys))
+
+  for (i in seq_along(dup_keys)) {
+    key <- dup_keys[[i]]
+    rows <- metrics_df[metrics_df$join_key == key, , drop = FALSE]
+    compare_frame <- rows[, compare_cols, drop = FALSE]
+    compare_frame[] <- lapply(compare_frame, function(col) {
+      if (is.numeric(col)) {
+        return(ifelse(is.na(col), NA_real_, col))
+      }
+      out <- as.character(col)
+      out[is.na(out)] <- ""
+      trimws(out)
+    })
+
+    row_strings <- apply(compare_frame, 1, function(r) paste(ifelse(is.na(r), "<NA>", r), collapse = "\r"))
+    if (length(unique(row_strings)) == 1L) {
+      exact_duplicate_keys <- c(exact_duplicate_keys, key)
+      kept_rows[[i]] <- rows[1, , drop = FALSE]
+    } else {
+      conflicting_duplicate_keys <- c(conflicting_duplicate_keys, key)
+      completeness_score <- apply(compare_frame, 1, function(r) {
+        sum(!(is.na(r) | r == ""))
+      })
+      best_idx <- which.max(completeness_score)
+      kept_rows[[i]] <- rows[best_idx, , drop = FALSE]
+    }
+  }
+
+  nondup_rows <- metrics_df[!duplicated(metrics_df$join_key) & !(metrics_df$join_key %in% dup_keys), , drop = FALSE]
+  deduped <- rbind(nondup_rows, do.call(rbind, kept_rows))
+
+  if (length(exact_duplicate_keys) > 0L) {
+    message(sprintf(
+      "Plate '%s' has %d exact duplicated CN metrics sample IDs in %s; collapsed to one row each.",
+      plate_name, length(exact_duplicate_keys), metrics_file
+    ))
+  }
+
+  if (length(conflicting_duplicate_keys) > 0L) {
+    warning(sprintf(
+      "Plate '%s' has %d conflicting duplicated CN metrics sample IDs in %s; kept the most complete row for each. Example IDs: %s.",
+      plate_name,
+      length(conflicting_duplicate_keys),
+      metrics_file,
+      paste(head(conflicting_duplicate_keys, 5L), collapse = ", ")
+    ))
+  }
+
+  deduped
+}
+
+build_missing_metrics_warning <- function(out_df, metrics_df, plate_name) {
+  missing_mask <- !(out_df$join_key %in% metrics_df$join_key)
+  missing_rows <- sum(missing_mask)
+
+  if (missing_rows == 0L) {
+    return(NULL)
+  }
+
+  missing_keys <- unique(out_df$join_key[missing_mask])
+  example_missing <- head(missing_keys[!is_blank(missing_keys)], 5L)
+  example_metrics <- head(unique(metrics_df$join_key[!is_blank(metrics_df$join_key)]), 5L)
+
+  parts <- c(
+    sprintf(
+      "Plate '%s' has %d bookmark rows without a matching CN metrics row.",
+      plate_name, missing_rows
+    ),
+    sprintf(
+      "Unique bookmark sample IDs: %d; unique CN metrics sample IDs: %d.",
+      length(unique(out_df$join_key[!is_blank(out_df$join_key)])),
+      length(unique(metrics_df$join_key[!is_blank(metrics_df$join_key)]))
+    )
+  )
+
+  if (length(example_missing) > 0L) {
+    parts <- c(
+      parts,
+      sprintf("Example unmatched bookmark IDs: %s.", paste(example_missing, collapse = ", "))
+    )
+  }
+
+  if (length(example_metrics) > 0L) {
+    parts <- c(
+      parts,
+      sprintf("Example CN metrics IDs: %s.", paste(example_metrics, collapse = ", "))
+    )
+  }
+
+  paste(parts, collapse = " ")
+}
+
+process_plate <- function(plate_dir, keep_source_plate = FALSE, strip_output_sample_suffix = FALSE) {
+  bookmark_file <- find_first_existing(
+    plate_dir,
+    c("^Bookmark_Analysis_AllSamples\\.txt$", "^Bookmark_Analysis_.*\\.txt$")
+  )
+  metrics_file <- find_first_existing(
+    plate_dir,
+    c("^CN_Metrics\\.csv$", "^CN[_ -]?Metrics.*\\.csv$")
+  )
+
+  if (is.na(bookmark_file) || is.na(metrics_file)) {
+    stop(sprintf("Plate directory is missing required files: %s", plate_dir))
+  }
+
+  plate_name <- derive_plate_name(plate_dir)
+  message(sprintf("Processing %s", plate_name))
+
+  bookmark <- read_delimited_loose(bookmark_file, sep = "\t")
+  bookmark_names <- normalize_name(colnames(bookmark))
+
+  sample_idx <- match_column(bookmark_names, c("SampleID", "Sample_ID"), bookmark_file)
+  bookmark_type_idx <- match_column(bookmark_names, c("BookmarkType", "Bookmark_Type"), bookmark_file)
+  chr_idx <- match_column(bookmark_names, c("Chr", "Chromosome"), bookmark_file)
+  start_idx <- match_column(bookmark_names, c("Start", "Start_Position"), bookmark_file)
+  end_idx <- match_column(bookmark_names, c("End", "End_Position"), bookmark_file)
+  size_idx <- match_column(bookmark_names, c("Size", "CNV_Size_BP"), bookmark_file)
+  value_idx <- match_column(bookmark_names, c("Value", "CNV_Value"), bookmark_file)
+  created_idx <- match_column(bookmark_names, c("CreatedDate", "Created_Date"), bookmark_file)
+  comment_idx <- match_column(bookmark_names, c("Comment", "Comments"), bookmark_file)
+
+  out <- data.frame(
+    row_id = seq_len(nrow(bookmark)),
+    sample_id = bookmark[[sample_idx]],
+    bookmark_type = bookmark[[bookmark_type_idx]],
+    chromosome = bookmark[[chr_idx]],
+    start_position = bookmark[[start_idx]],
+    end_position = bookmark[[end_idx]],
+    cnv_size_bp = bookmark[[size_idx]],
+    cnv_value = bookmark[[value_idx]],
+    created_date = bookmark[[created_idx]],
+    comment = bookmark[[comment_idx]],
+    stringsAsFactors = FALSE
+  )
+
+  if (strip_output_sample_suffix) {
+    out$sample_id <- strip_sample_suffix(out$sample_id)
+  }
+
+  out$cnv_confidence <- extract_cnv_confidence(out$comment)
+  out$join_key <- normalize_sample_id_for_join(bookmark[[sample_idx]])
+
+  metrics_raw <- read_metrics_table(metrics_file)
+  metrics_names <- normalize_name(colnames(metrics_raw))
+
+  metrics_sample_idx <- match_column(metrics_names, c("SampleID", "Sample_ID"), metrics_file)
+  logr_mean_col <- match_metric_column(metrics_names, metric = "logr", stat = "mean")
+  logr_dev_col <- match_metric_column(metrics_names, metric = "logr", stat = "dev")
+  baf_mean_col <- match_metric_column(metrics_names, metric = "baf", stat = "mean")
+  baf_dev_col <- match_metric_column(metrics_names, metric = "baf", stat = "dev")
+
+  metrics <- data.frame(
+    join_key = normalize_sample_id_for_join(metrics_raw[[metrics_sample_idx]]),
+    logr_mean_all = suppressWarnings(as.numeric(metrics_raw[[logr_mean_col]])),
+    logr_dev_all = suppressWarnings(as.numeric(metrics_raw[[logr_dev_col]])),
+    baf_mean_all = suppressWarnings(as.numeric(metrics_raw[[baf_mean_col]])),
+    baf_dev_all = suppressWarnings(as.numeric(metrics_raw[[baf_dev_col]])),
+    stringsAsFactors = FALSE
+  )
+
+  metrics <- metrics[!is_blank(metrics$join_key), , drop = FALSE]
+  metrics <- deduplicate_metrics(metrics, plate_name, metrics_file)
+
+  merged <- merge(out, metrics, by = "join_key", all.x = TRUE, sort = FALSE)
+  merged <- merged[order(merged$row_id), , drop = FALSE]
+
+  if (keep_source_plate) {
+    merged$source_plate <- plate_name
+  }
+
+  missing_metrics_warning <- build_missing_metrics_warning(out, metrics, plate_name)
+  if (!is.null(missing_metrics_warning)) {
+    warning(missing_metrics_warning)
+  }
+
+  final_cols <- c(
+    "sample_id",
+    if (keep_source_plate) "source_plate" else NULL,
+    "bookmark_type",
+    "chromosome",
+    "start_position",
+    "end_position",
+    "cnv_size_bp",
+    "cnv_value",
+    "cnv_confidence",
+    "created_date",
+    "comment",
+    "logr_mean_all",
+    "logr_dev_all",
+    "baf_mean_all",
+    "baf_dev_all"
+  )
+
+  merged[, final_cols, drop = FALSE]
+}
+
+find_plate_dirs <- function(root) {
+  bookmark_paths <- list.files(
+    root,
+    pattern = "^Bookmark_Analysis_AllSamples\\.txt$",
+    recursive = TRUE,
+    full.names = TRUE,
+    ignore.case = TRUE
+  )
+
+  if (length(bookmark_paths) == 0L) {
+    return(character())
+  }
+
+  dirs <- unique(dirname(bookmark_paths))
+  dirs[sapply(dirs, function(dir) {
+    !is.na(find_first_existing(dir, c("^CN_Metrics\\.csv$", "^CN[_ -]?Metrics.*\\.csv$")))
+  })]
+}
+
+main <- function() {
+  opts <- parse_args(commandArgs(trailingOnly = TRUE))
+  input_root <- normalizePath(opts$input_root, mustWork = TRUE)
+  plate_dirs <- find_plate_dirs(input_root)
+
+  if (length(plate_dirs) == 0L) {
+    stop(sprintf(
+      "No plate folders were found under %s. Expected Bookmark_Analysis_AllSamples.txt and CN_Metrics.csv.",
+      input_root
+    ))
+  }
+
+  message(sprintf("Found %d plate folder(s).", length(plate_dirs)))
+  plate_results <- lapply(
+    plate_dirs,
+    function(dir) {
+      process_plate(
+        plate_dir = dir,
+        keep_source_plate = opts$keep_source_plate,
+        strip_output_sample_suffix = opts$strip_output_sample_suffix
+      )
+    }
+  )
+
+  combined <- do.call(rbind, plate_results)
+  output_path <- opts$output_file
+  if (!grepl("^/", output_path)) {
+    output_path <- file.path(getwd(), output_path)
+  }
+
+  write.csv(combined, file = output_path, row.names = FALSE, quote = TRUE)
+
+  message(sprintf("Wrote %d rows to %s", nrow(combined), output_path))
+  invisible(combined)
+}
+
+main()

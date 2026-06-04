@@ -1,0 +1,597 @@
+#!/usr/bin/env Rscript
+
+options(stringsAsFactors = FALSE, warn = 1)
+
+usage <- function() {
+  cat(
+    paste(
+      "Usage:",
+      "  Rscript build_cnv_from_genotyping_report.R [--input-root PATH] [--output-file PATH]",
+      "                                           [--keep-source-plate] [--strip-output-sample-suffix]",
+      "                                           [--chunk-size N]",
+      "",
+      "Description:",
+      "  Finds Genotyping Report files under plate directories, reshapes sample-specific CNV",
+      "  columns into long format, filters rows where CNV value != 2 and CNV confidence is blank,",
+      "  and writes one combined CSV.",
+      "",
+      "Options:",
+      "  --input-root PATH                 Root directory to search recursively. Default: .",
+      "  --output-file PATH                Output CSV path. Default: cnv_genotyping_report_combined.csv",
+      "  --keep-source-plate               Add a source_plate column to the output.",
+      "  --strip-output-sample-suffix      Remove a trailing [n] suffix from sample_id in output.",
+      "  --chunk-size N                    Number of data rows to process per chunk. Default: 5000",
+      "  --help                            Show this message.",
+      sep = "\n"
+    )
+  )
+}
+
+parse_args <- function(args) {
+  opts <- list(
+    input_root = ".",
+    output_file = "cnv_genotyping_report_combined.csv",
+    keep_source_plate = FALSE,
+    strip_output_sample_suffix = FALSE,
+    chunk_size = 5000L
+  )
+
+  i <- 1L
+  while (i <= length(args)) {
+    arg <- args[[i]]
+    if (arg == "--input-root") {
+      i <- i + 1L
+      if (i > length(args)) stop("--input-root requires a value")
+      opts$input_root <- args[[i]]
+    } else if (arg == "--output-file") {
+      i <- i + 1L
+      if (i > length(args)) stop("--output-file requires a value")
+      opts$output_file <- args[[i]]
+    } else if (arg == "--keep-source-plate") {
+      opts$keep_source_plate <- TRUE
+    } else if (arg == "--strip-output-sample-suffix") {
+      opts$strip_output_sample_suffix <- TRUE
+    } else if (arg == "--chunk-size") {
+      i <- i + 1L
+      if (i > length(args)) stop("--chunk-size requires a value")
+      opts$chunk_size <- as.integer(args[[i]])
+      if (is.na(opts$chunk_size) || opts$chunk_size <= 0L) {
+        stop("--chunk-size must be a positive integer")
+      }
+    } else if (arg == "--help") {
+      usage()
+      quit(save = "no", status = 0L)
+    } else {
+      stop(sprintf("Unknown argument: %s", arg))
+    }
+    i <- i + 1L
+  }
+
+  opts
+}
+
+clean_sample_id <- function(x) {
+  x <- as.character(x)
+  x[is.na(x)] <- ""
+  x <- iconv(x, from = "", to = "UTF-8", sub = "")
+  x[is.na(x)] <- ""
+  invisible_chars <- intToUtf8(c(
+    0x00A0, 0x2007, 0x202F, 0x200B, 0x200C, 0x200D, 0xFEFF
+  ))
+  x <- gsub(sprintf("[%s]", invisible_chars), "", x, perl = TRUE)
+  x <- trimws(x)
+  x <- gsub("[[:space:]]+", "", x, perl = TRUE)
+  x
+}
+
+strip_sample_suffix <- function(x) {
+  x <- clean_sample_id(x)
+  sub("\\[[0-9]+\\]$", "", x)
+}
+
+is_blank <- function(x) {
+  is.na(x) | trimws(as.character(x)) == ""
+}
+
+fill_forward <- function(x) {
+  out <- as.character(x)
+  last <- ""
+  for (i in seq_along(out)) {
+    if (is_blank(out[[i]])) {
+      out[[i]] <- last
+    } else {
+      last <- out[[i]]
+    }
+  }
+  out
+}
+
+sanitize_header_preserve_case <- function(x) {
+  x <- trimws(as.character(x))
+  x[is.na(x)] <- ""
+  x <- iconv(x, from = "", to = "UTF-8", sub = "")
+  x[is.na(x)] <- ""
+  x <- gsub("[^A-Za-z0-9]+", "_", x)
+  x <- gsub("_+", "_", x)
+  x <- gsub("^_+|_+$", "", x)
+  x
+}
+
+normalize_header <- function(x) {
+  tolower(sanitize_header_preserve_case(x))
+}
+
+is_numeric_like <- function(x) {
+  x <- trimws(as.character(x))
+  x != "" & grepl("^[+-]?[0-9]*\\.?[0-9]+([eE][+-]?[0-9]+)?$", x)
+}
+
+detect_delimiter <- function(line) {
+  tab_count <- lengths(regmatches(line, gregexpr("\t", line, fixed = TRUE)))
+  comma_count <- lengths(regmatches(line, gregexpr(",", line, fixed = TRUE)))
+  if (tab_count >= comma_count) "\t" else ","
+}
+
+split_line <- function(line, delimiter) {
+  strsplit(line, delimiter, fixed = TRUE)[[1L]]
+}
+
+looks_like_data_row <- function(values) {
+  values <- trimws(as.character(values))
+  payload <- values[!is_blank(values)]
+  if (length(payload) == 0L) {
+    return(FALSE)
+  }
+  mean(is_numeric_like(payload)) >= 0.5
+}
+
+looks_like_subfield_row <- function(values) {
+  norm <- normalize_header(values)
+  subfield_terms <- c(
+    "gtype", "score", "theta", "r",
+    "b_allele_freq", "ballelefreq", "log_r_ratio", "logrratio",
+    "top_alleles", "topalleles", "plus_minus_allele", "plus_minus",
+    "plusminusallele", "cnv_value", "cnvvalue", "cnv_confidence", "cnvconfidence"
+  )
+  sum(norm %in% subfield_terms) >= 3L
+}
+
+find_first_existing <- function(path, patterns) {
+  files <- list.files(path, full.names = TRUE, recursive = FALSE, all.files = FALSE)
+  hits <- character()
+  for (pattern in patterns) {
+    matches <- files[grepl(pattern, basename(files), ignore.case = TRUE)]
+    if (length(matches) > 0L) {
+      hits <- c(hits, matches)
+    }
+  }
+  if (length(hits) == 0L) {
+    return(NA_character_)
+  }
+  unique(hits)[[1L]]
+}
+
+derive_plate_name <- function(file_dir) {
+  current_name <- basename(file_dir)
+  generic_names <- c("qc_report", "results", "output", "exports", "files")
+  if (tolower(current_name) %in% generic_names) {
+    parent_name <- basename(dirname(file_dir))
+    if (!is.na(parent_name) && nzchar(parent_name) && parent_name != ".") {
+      return(parent_name)
+    }
+  }
+  current_name
+}
+
+locate_data_section <- function(preview_lines) {
+  data_idx <- which(trimws(preview_lines) == "[Data]")
+  if (length(data_idx) > 0L) {
+    return(data_idx[[1L]])
+  }
+
+  fallback_idx <- which(
+    grepl("Index", preview_lines, ignore.case = TRUE) &
+      grepl("Chr|Chromosome", preview_lines, ignore.case = TRUE)
+  )
+  if (length(fallback_idx) > 0L) {
+    return(fallback_idx[[1L]] - 1L)
+  }
+
+  stop("Could not find a [Data] marker or header row containing Index and Chr/Chromosome.")
+}
+
+inspect_genotyping_report <- function(file) {
+  preview <- readLines(file, n = 200L, warn = FALSE)
+  if (length(preview) == 0L) {
+    stop(sprintf("File is empty: %s", file))
+  }
+
+  data_marker_idx <- locate_data_section(preview)
+  after_data <- preview[(data_marker_idx + 1L):length(preview)]
+  after_data <- after_data[trimws(after_data) != ""]
+  if (length(after_data) < 2L) {
+    stop(sprintf("Not enough lines after [Data] marker in %s", file))
+  }
+
+  delimiter <- detect_delimiter(after_data[[1L]])
+  header_line1 <- split_line(after_data[[1L]], delimiter)
+  header_rows <- 1L
+  header_line2 <- character()
+
+  if (length(after_data) >= 2L) {
+    probe_line2 <- split_line(after_data[[2L]], delimiter)
+    if (!looks_like_data_row(probe_line2) && looks_like_subfield_row(probe_line2)) {
+      header_rows <- 2L
+      header_line2 <- probe_line2
+    }
+  }
+
+  if (header_rows == 2L) {
+    max_len <- max(length(header_line1), length(header_line2))
+    length(header_line1) <- max_len
+    length(header_line2) <- max_len
+    header_line1[is.na(header_line1)] <- ""
+    header_line2[is.na(header_line2)] <- ""
+    header_line1 <- fill_forward(header_line1)
+    header_preserved <- vapply(seq_len(max_len), function(i) {
+      pieces <- c(header_line1[[i]], header_line2[[i]])
+      pieces <- pieces[!is_blank(pieces)]
+      paste(pieces, collapse = "_")
+    }, character(1))
+  } else {
+    header_preserved <- header_line1
+  }
+
+  header_preserved <- sanitize_header_preserve_case(header_preserved)
+  header_normalized <- tolower(header_preserved)
+
+  list(
+    delimiter = delimiter,
+    data_marker_idx = data_marker_idx,
+    header_rows = header_rows,
+    headers_preserved = header_preserved,
+    headers_normalized = header_normalized
+  )
+}
+
+match_optional_column <- function(headers_normalized, candidates) {
+  idx <- which(headers_normalized %in% candidates)
+  if (length(idx) == 0L) {
+    return(NA_integer_)
+  }
+  idx[[1L]]
+}
+
+parse_sample_column <- function(header_preserved, header_normalized) {
+  field_aliases <- list(
+    gtype = c("gtype"),
+    score = c("score"),
+    theta = c("theta"),
+    r = c("r"),
+    b_allele_freq = c("b_allele_freq", "ballelefreq", "b_allelefreq"),
+    log_r_ratio = c("log_r_ratio", "logrratio"),
+    top_alleles = c("top_alleles", "topalleles"),
+    plus_minus_allele = c("plus_minus_allele", "plus_minus", "plusminusallele"),
+    cnv_value = c("cnv_value", "cnvvalue"),
+    cnv_confidence = c("cnv_confidence", "cnvconfidence")
+  )
+
+  blacklist_prefixes <- c("gentrain", "gen_train")
+
+  for (field_name in names(field_aliases)) {
+    aliases <- field_aliases[[field_name]]
+    for (alias in aliases) {
+      suffix <- paste0("_", alias)
+      if (endsWith(header_normalized, suffix)) {
+        prefix_normalized <- substr(header_normalized, 1L, nchar(header_normalized) - nchar(suffix))
+        if (prefix_normalized %in% blacklist_prefixes || is_blank(prefix_normalized)) {
+          next
+        }
+        prefix_preserved <- substr(header_preserved, 1L, nchar(header_preserved) - nchar(suffix))
+        prefix_preserved <- gsub("_+$", "", prefix_preserved)
+        return(list(sample_prefix = prefix_preserved, field_name = field_name))
+      }
+    }
+  }
+
+  NULL
+}
+
+build_sample_map <- function(headers_preserved, headers_normalized) {
+  sample_map <- list()
+  for (i in seq_along(headers_preserved)) {
+    parsed <- parse_sample_column(headers_preserved[[i]], headers_normalized[[i]])
+    if (is.null(parsed)) {
+      next
+    }
+    key <- parsed$sample_prefix
+    if (is.null(sample_map[[key]])) {
+      sample_map[[key]] <- list(sample_id = key)
+    }
+    sample_map[[key]][[parsed$field_name]] <- i
+  }
+
+  sample_map <- sample_map[vapply(sample_map, function(x) !is.null(x$cnv_value), logical(1))]
+  if (length(sample_map) == 0L) {
+    stop("Could not identify any sample-specific CNV Value columns in the Genotyping Report.")
+  }
+
+  sample_map
+}
+
+prepare_output_columns <- function(keep_source_plate) {
+  c(
+    if (keep_source_plate) "source_plate" else NULL,
+    "source_file",
+    "sample_id",
+    "index",
+    "marker_name",
+    "address",
+    "chromosome",
+    "position",
+    "gentrain_score",
+    "frac_a",
+    "frac_c",
+    "frac_g",
+    "frac_t",
+    "gtype",
+    "score",
+    "theta",
+    "r",
+    "b_allele_freq",
+    "log_r_ratio",
+    "top_alleles",
+    "plus_minus_allele",
+    "cnv_value",
+    "cnv_confidence"
+  )
+}
+
+coerce_chunk_width <- function(chunk, expected_cols) {
+  if (ncol(chunk) < expected_cols) {
+    for (i in seq_len(expected_cols - ncol(chunk))) {
+      chunk[[ncol(chunk) + 1L]] <- ""
+    }
+  } else if (ncol(chunk) > expected_cols) {
+    chunk <- chunk[, seq_len(expected_cols), drop = FALSE]
+  }
+  chunk
+}
+
+read_chunk <- function(con, delimiter, expected_cols, chunk_size) {
+  chunk <- tryCatch(
+    read.table(
+      file = con,
+      sep = delimiter,
+      header = FALSE,
+      quote = "",
+      comment.char = "",
+      fill = TRUE,
+      check.names = FALSE,
+      stringsAsFactors = FALSE,
+      nrows = chunk_size
+    ),
+    error = function(e) {
+      if (grepl("no lines available in input", conditionMessage(e), fixed = TRUE)) {
+        return(data.frame())
+      }
+      stop(e)
+    }
+  )
+
+  if (nrow(chunk) == 0L) {
+    return(chunk)
+  }
+
+  chunk <- coerce_chunk_width(chunk, expected_cols)
+  chunk[] <- lapply(chunk, function(col) {
+    out <- as.character(col)
+    out[is.na(out)] <- ""
+    out
+  })
+  chunk
+}
+
+to_non_normal_cnv_mask <- function(values) {
+  values_chr <- trimws(as.character(values))
+  num_vals <- suppressWarnings(as.numeric(values_chr))
+  non_normal <- rep(FALSE, length(values_chr))
+  parsed <- !is.na(num_vals)
+  non_normal[parsed] <- num_vals[parsed] != 2
+  non_normal[!parsed] <- !is_blank(values_chr[!parsed]) & values_chr[!parsed] != "2"
+  non_normal
+}
+
+safe_col <- function(chunk, idx) {
+  if (is.na(idx) || idx < 1L || idx > ncol(chunk)) {
+    return(rep("", nrow(chunk)))
+  }
+  as.character(chunk[[idx]])
+}
+
+write_output_rows <- function(df, output_path, append_mode) {
+  write.table(
+    df,
+    file = output_path,
+    sep = ",",
+    row.names = FALSE,
+    col.names = !append_mode,
+    append = append_mode,
+    quote = TRUE,
+    qmethod = "double"
+  )
+}
+
+process_genotyping_report <- function(
+  file,
+  output_path,
+  append_mode,
+  keep_source_plate = FALSE,
+  strip_output_sample_suffix = FALSE,
+  chunk_size = 5000L
+) {
+  report_info <- inspect_genotyping_report(file)
+  sample_map <- build_sample_map(report_info$headers_preserved, report_info$headers_normalized)
+  plate_name <- derive_plate_name(dirname(file))
+  message(sprintf("Processing %s", plate_name))
+
+  fixed_col_idx <- list(
+    index = match_optional_column(report_info$headers_normalized, c("index")),
+    marker_name = match_optional_column(report_info$headers_normalized, c("name", "snp_name")),
+    address = match_optional_column(report_info$headers_normalized, c("address")),
+    chromosome = match_optional_column(report_info$headers_normalized, c("chr", "chromosome")),
+    position = match_optional_column(report_info$headers_normalized, c("position", "pos")),
+    gentrain_score = match_optional_column(report_info$headers_normalized, c("gentrain_score", "gentrainscore")),
+    frac_a = match_optional_column(report_info$headers_normalized, c("frac_a", "fraca")),
+    frac_c = match_optional_column(report_info$headers_normalized, c("frac_c", "fracc")),
+    frac_g = match_optional_column(report_info$headers_normalized, c("frac_g", "fracg")),
+    frac_t = match_optional_column(report_info$headers_normalized, c("frac_t", "fract"))
+  )
+
+  output_columns <- prepare_output_columns(keep_source_plate)
+  rows_written <- 0L
+  con <- file(file, open = "r")
+  on.exit(close(con), add = TRUE)
+
+  lines_to_skip <- report_info$data_marker_idx + report_info$header_rows
+  if (lines_to_skip > 0L) {
+    readLines(con, n = lines_to_skip, warn = FALSE)
+  }
+
+  repeat {
+    chunk <- read_chunk(
+      con = con,
+      delimiter = report_info$delimiter,
+      expected_cols = length(report_info$headers_preserved),
+      chunk_size = chunk_size
+    )
+
+    if (nrow(chunk) == 0L) {
+      break
+    }
+
+    chunk_results <- vector("list", length(sample_map))
+    result_idx <- 0L
+
+    for (sample_entry in sample_map) {
+      cnv_value <- safe_col(chunk, sample_entry$cnv_value)
+      cnv_confidence <- safe_col(chunk, sample_entry$cnv_confidence %||% NA_integer_)
+      keep_mask <- to_non_normal_cnv_mask(cnv_value) & is_blank(cnv_confidence)
+      if (!any(keep_mask)) {
+        next
+      }
+
+      sample_id <- clean_sample_id(sample_entry$sample_id)
+      if (strip_output_sample_suffix) {
+        sample_id <- strip_sample_suffix(sample_id)
+      }
+
+      result_idx <- result_idx + 1L
+      out <- data.frame(
+        source_file = basename(file),
+        sample_id = rep(sample_id, sum(keep_mask)),
+        index = safe_col(chunk, fixed_col_idx$index)[keep_mask],
+        marker_name = safe_col(chunk, fixed_col_idx$marker_name)[keep_mask],
+        address = safe_col(chunk, fixed_col_idx$address)[keep_mask],
+        chromosome = safe_col(chunk, fixed_col_idx$chromosome)[keep_mask],
+        position = safe_col(chunk, fixed_col_idx$position)[keep_mask],
+        gentrain_score = safe_col(chunk, fixed_col_idx$gentrain_score)[keep_mask],
+        frac_a = safe_col(chunk, fixed_col_idx$frac_a)[keep_mask],
+        frac_c = safe_col(chunk, fixed_col_idx$frac_c)[keep_mask],
+        frac_g = safe_col(chunk, fixed_col_idx$frac_g)[keep_mask],
+        frac_t = safe_col(chunk, fixed_col_idx$frac_t)[keep_mask],
+        gtype = safe_col(chunk, sample_entry$gtype %||% NA_integer_)[keep_mask],
+        score = safe_col(chunk, sample_entry$score %||% NA_integer_)[keep_mask],
+        theta = safe_col(chunk, sample_entry$theta %||% NA_integer_)[keep_mask],
+        r = safe_col(chunk, sample_entry$r %||% NA_integer_)[keep_mask],
+        b_allele_freq = safe_col(chunk, sample_entry$b_allele_freq %||% NA_integer_)[keep_mask],
+        log_r_ratio = safe_col(chunk, sample_entry$log_r_ratio %||% NA_integer_)[keep_mask],
+        top_alleles = safe_col(chunk, sample_entry$top_alleles %||% NA_integer_)[keep_mask],
+        plus_minus_allele = safe_col(chunk, sample_entry$plus_minus_allele %||% NA_integer_)[keep_mask],
+        cnv_value = cnv_value[keep_mask],
+        cnv_confidence = cnv_confidence[keep_mask],
+        stringsAsFactors = FALSE
+      )
+
+      if (keep_source_plate) {
+        out$source_plate <- rep(plate_name, nrow(out))
+      }
+
+      out <- out[, output_columns, drop = FALSE]
+      chunk_results[[result_idx]] <- out
+    }
+
+    if (result_idx > 0L) {
+      out_chunk <- do.call(rbind, chunk_results[seq_len(result_idx)])
+      write_output_rows(out_chunk, output_path = output_path, append_mode = append_mode)
+      append_mode <- TRUE
+      rows_written <- rows_written + nrow(out_chunk)
+    }
+  }
+
+  rows_written
+}
+
+find_genotyping_report_files <- function(root) {
+  files <- list.files(
+    root,
+    recursive = TRUE,
+    full.names = TRUE,
+    ignore.case = TRUE
+  )
+
+  files[
+    grepl("genotyping", basename(files), ignore.case = TRUE) &
+      grepl("report", basename(files), ignore.case = TRUE) &
+      grepl("\\.(txt|tsv|csv)$", basename(files), ignore.case = TRUE)
+  ]
+}
+
+`%||%` <- function(x, y) {
+  if (is.null(x)) y else x
+}
+
+main <- function() {
+  opts <- parse_args(commandArgs(trailingOnly = TRUE))
+  input_root <- normalizePath(opts$input_root, mustWork = TRUE)
+  report_files <- find_genotyping_report_files(input_root)
+
+  if (length(report_files) == 0L) {
+    stop(sprintf(
+      "No Genotyping Report files were found under %s.",
+      input_root
+    ))
+  }
+
+  output_path <- opts$output_file
+  if (!grepl("^/", output_path)) {
+    output_path <- file.path(getwd(), output_path)
+  }
+
+  if (file.exists(output_path)) {
+    file.remove(output_path)
+  }
+
+  message(sprintf("Found %d Genotyping Report file(s).", length(report_files)))
+  total_rows <- 0L
+  append_mode <- FALSE
+
+  for (file in report_files) {
+    rows_written <- process_genotyping_report(
+      file = file,
+      output_path = output_path,
+      append_mode = append_mode,
+      keep_source_plate = opts$keep_source_plate,
+      strip_output_sample_suffix = opts$strip_output_sample_suffix,
+      chunk_size = opts$chunk_size
+    )
+    if (rows_written > 0L) {
+      append_mode <- TRUE
+      total_rows <- total_rows + rows_written
+    }
+  }
+
+  message(sprintf("Wrote %d rows to %s", total_rows, output_path))
+}
+
+main()

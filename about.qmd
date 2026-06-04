@@ -1,0 +1,18 @@
+---
+title: "About"
+---
+
+This is a GitHub Pages website created with **Quarto/R**.
+
+Recommended workflow:
+
+1. Edit project Markdown files in RStudio.
+2. Edit `data/projects.csv` when adding or changing project metadata.
+3. Render the website using:
+
+```r
+quarto::quarto_render()
+```
+
+4. Commit and push changes to GitHub from RStudio.
+5. GitHub Pages can serve the site from the `docs/` folder.
